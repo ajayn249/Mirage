@@ -1,0 +1,4373 @@
+[
+  {
+    "id": "mirage_ecommerce_42_00000",
+    "user": {
+      "id": "user_1309_0012",
+      "name": "Bill Foster",
+      "email": "bill.foster110@gregory-anderson.com",
+      "segment": "power_buyer",
+      "role": "brand_loyalist",
+      "tenure_months": 35,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/London",
+      "persona_seed": 5211
+    },
+    "feedback": {
+      "text": "The checkout flow bug introduced in the latest build is causing widespread flash sale failures. I've traced it to a regression in the sync layer. Multiple users are reporting the same stack trace. This needs an urgent hotfix.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Checkout > Payment Declined Erroneously"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "checkout_flow",
+      "order_value_tier": "medium",
+      "device_os": "Android",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-09T15:38:24.729915+00:00",
+    "scenario": "support_crisis",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.781,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['checkout flow', 'flash sale']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'checkout', 'payment declined erroneously'], matched in text: ['checkout']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'checkout flow': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'support_crisis': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00001",
+    "user": {
+      "id": "user_1309_0308",
+      "name": "Angela Johnson",
+      "email": "angela.johnson854@tucker.net",
+      "segment": "smb_seller",
+      "role": "artisan_seller",
+      "tenure_months": 27,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 1689
+    },
+    "feedback": {
+      "text": "product listings is delivering ROI immediately. The escrow payment workflow cut our process time in half. Highly recommend.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Listings > Variation Management"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Android App",
+      "user_type": "seller",
+      "feature_area": "product_listings",
+      "order_value_tier": "medium",
+      "device_os": "Android",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-04T10:17:03.944468-06:00",
+    "scenario": "happy_trial",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.736,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['product listing', 'escrow payment']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'concise_business': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'listings', 'variation management'], matched in text: ['listings']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.3,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'product listings': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'happy_trial': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00002",
+    "user": {
+      "id": "user_1309_0079",
+      "name": "Melissa Lucas",
+      "email": "melissa.lucas314@miles.biz",
+      "segment": "smb_seller",
+      "role": "artisan_seller",
+      "tenure_months": 26,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 201
+    },
+    "feedback": {
+      "text": "Can't justify the cost with checkout flow in this state. seller performance score doesn't meet our workflow needs. Evaluating alternatives \u2014 expecting to churn next month.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Performance > Checkout > Slow Page Load",
+        "User Experience > Checkout > Guest Checkout"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "Mobile Web",
+      "user_type": "buyer",
+      "feature_area": "checkout_flow",
+      "order_value_tier": "low",
+      "device_os": "Windows",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-18T10:01:25.520566-05:00",
+    "scenario": "churning_smb",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.673,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=3, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['checkout flow', 'seller performance score']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'concise_business': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['performance', 'checkout', 'slow page load', 'user experience'], matched in text: ['performance', 'checkout', 'checkout']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'checkout flow': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00003",
+    "user": {
+      "id": "user_1309_0193",
+      "name": "Austin Lutz",
+      "email": "austin.lutz457@phillips-gomez.com",
+      "segment": "power_buyer",
+      "role": "subscription_member",
+      "tenure_months": 43,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/London",
+      "persona_seed": 3551
+    },
+    "feedback": {
+      "text": "Really appreciate how the returns and refunds system handles dispute resolution \u2014 the throughput is impressive and the latency is consistently low. Great technical execution.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Policy & Trust > Returns > Return Window Policy"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Android App",
+      "user_type": "seller",
+      "feature_area": "returns_and_refunds",
+      "order_value_tier": "high",
+      "device_os": "Android",
+      "region": "APAC",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-25T09:58:08.513024+00:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.747,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['dispute resolution']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['policy & trust', 'returns', 'return window policy'], matched in text: ['returns']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'returns and refunds': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'positive_feedback': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00004",
+    "user": {
+      "id": "user_1309_0437",
+      "name": "Christopher Ochoa",
+      "email": "christopher.ochoa900@harris.info",
+      "segment": "casual_buyer",
+      "role": "deal_hunter",
+      "tenure_months": 7,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Denver",
+      "persona_seed": 7435
+    },
+    "feedback": {
+      "text": "Omg I love seller dashboard so much!! The fulfillment SLA feature is literally amazing and makes everything so much easier. Keep it up!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Seller Dashboard > Order Notification Delay"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "Web",
+      "user_type": "buyer",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "high",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-06T04:35:10.372381-07:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.821,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['seller dashboard', 'fulfillment SLA']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'seller dashboard', 'order notification delay'], matched in text: ['seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00005",
+    "user": {
+      "id": "user_1309_0273",
+      "name": "Julie Oneal",
+      "email": "julie.oneal315@lang.org",
+      "segment": "casual_buyer",
+      "role": "gift_buyer",
+      "tenure_months": 12,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 249
+    },
+    "feedback": {
+      "text": "Still broken. order management not working, can't access bulk upload, submitted a ticket days ago and nothing. I'm not the only one experiencing this!",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Feature Request > Orders > Batch Order Processing"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "order_management",
+      "order_value_tier": "medium",
+      "device_os": "Android",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2025-12-08T05:16:31.735194-05:00",
+    "scenario": "support_crisis",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.499,
+      "grade": "D",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['bulk upload']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'casual_consumer': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['feature request', 'orders', 'batch order processing'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'critical': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'order management': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'support_crisis': 4 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00006",
+    "user": {
+      "id": "user_1309_0025",
+      "name": "Terry Smith",
+      "email": "terry.smith490@mendoza-taylor.com",
+      "segment": "smb_seller",
+      "role": "small_business_seller",
+      "tenure_months": 22,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 4710
+    },
+    "feedback": {
+      "text": "Feature request: add purchase protection to the product listings workflow. This would improve team productivity and is something our stakeholders have been asking for.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Feature Request > Listings > Video Demos"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Mobile Web",
+      "user_type": "seller",
+      "feature_area": "product_listings",
+      "order_value_tier": "low",
+      "device_os": "Android",
+      "region": "LATAM",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-26T04:29:47.401585-08:00",
+    "scenario": "feature_request",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.714,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='neutral' (neg=0, pos=0, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['product listing', 'purchase protection']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'concise_business': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['feature request', 'listings', 'video demos'], matched in text: ['feature request', 'listings']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'product listings': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 5 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00007",
+    "user": {
+      "id": "user_1309_0381",
+      "name": "Sharon Williams",
+      "email": "sharon.williams672@bolton-lewis.com",
+      "segment": "power_buyer",
+      "role": "frequent_buyer",
+      "tenure_months": 37,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 9006
+    },
+    "feedback": {
+      "text": "Impressive \u2014 the seller dashboard performance is well above what I benchmarked against competitors. The click-through rate integration is seamless and the API response times are excellent. Definitely upgrading after the trial.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Product > Seller Dashboard > Analytics & Reporting",
+        "Bug Report > Seller Dashboard > Order Notification Delay"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Android App",
+      "user_type": "seller",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "MENA",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-09T14:41:31.300687-05:00",
+    "scenario": "happy_trial",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.821,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['seller dashboard', 'click-through rate']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'seller dashboard', 'analytics & reporting', 'bug report'], matched in text: ['seller dashboard', 'seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00008",
+    "user": {
+      "id": "user_1309_0078",
+      "name": "Heather Boyer",
+      "email": "heather.boyer979@coleman-carson.com",
+      "segment": "casual_buyer",
+      "role": "deal_hunter",
+      "tenure_months": 14,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 6845
+    },
+    "feedback": {
+      "text": "Omg I love checkout flow so much!! The seller central feature is literally amazing and makes everything so much easier. Keep it up!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Performance > Checkout > Slow Page Load"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Web",
+      "user_type": "buyer",
+      "feature_area": "checkout_flow",
+      "order_value_tier": "low",
+      "device_os": "macOS",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-30T11:27:40.973932-06:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.821,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['checkout flow', 'seller central']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['performance', 'checkout', 'slow page load'], matched in text: ['checkout']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'checkout flow': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00009",
+    "user": {
+      "id": "user_1309_0393",
+      "name": "Keith Stout",
+      "email": "keith.stout151@sanchez-robertson.com",
+      "segment": "casual_buyer",
+      "role": "gift_buyer",
+      "tenure_months": 11,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/London",
+      "persona_seed": 9769
+    },
+    "feedback": {
+      "text": "I really like this app but seller dashboard keeps giving me trouble. The cart abandonment part specifically just doesn't work the way it should. Please fix it!",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Feature Request > Seller Dashboard > Bulk Edit Listings"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "enterprise",
+      "device_os": "Windows",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-04T16:49:53.475492+00:00",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.756,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['cart abandonment', 'seller dashboard']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'seller dashboard', 'bulk edit listings'], matched in text: ['seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'general_complaint': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00010",
+    "user": {
+      "id": "user_1309_0259",
+      "name": "Christopher Gonzalez DDS",
+      "email": "christopher.gonzalez.dds260@hodge.info",
+      "segment": "casual_buyer",
+      "role": "deal_hunter",
+      "tenure_months": 22,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 7607
+    },
+    "feedback": {
+      "text": "I really like this app but checkout flow keeps giving me trouble. The dispute resolution part specifically just doesn't work the way it should. Please fix it!",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Checkout > Guest Checkout",
+        "Performance > Checkout > Slow Page Load"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "checkout_flow",
+      "order_value_tier": "enterprise",
+      "device_os": "macOS",
+      "region": "LATAM",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2025-11-24T01:54:20.156560-08:00",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.756,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['checkout flow', 'dispute resolution']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'checkout', 'guest checkout', 'performance'], matched in text: ['checkout', 'checkout']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'checkout flow': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'general_complaint': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00011",
+    "user": {
+      "id": "user_1309_0449",
+      "name": "Cynthia Lindsey",
+      "email": "cynthia.lindsey404@owen.net",
+      "segment": "casual_buyer",
+      "role": "deal_hunter",
+      "tenure_months": 3,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/Berlin",
+      "persona_seed": 5415
+    },
+    "feedback": {
+      "text": "Omg I love order management so much!! The estimated delivery date feature is literally amazing and makes everything so much easier. Keep it up!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Product > Orders > Automated Returns Flow"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "order_management",
+      "order_value_tier": "low",
+      "device_os": "Android",
+      "region": "APAC",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-05T10:26:06.066234+01:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.739,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['estimated delivery date']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['product', 'orders', 'automated returns flow'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'order management': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00012",
+    "user": {
+      "id": "user_1309_0084",
+      "name": "Ebony Schneider",
+      "email": "ebony.schneider328@gray-moreno.info",
+      "segment": "enterprise_seller",
+      "role": "marketplace_manager",
+      "tenure_months": 45,
+      "communication_style": "formal_enterprise",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 9236
+    },
+    "feedback": {
+      "text": "We are pleased to formally commend the customer support performance. The chargeback capabilities have exceeded our enterprise requirements and we are highly satisfied with the platform.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Support > 24/7 Live Chat",
+        "Bug Report > Support > Chat Widget Not Loading"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "Android App",
+      "user_type": "seller",
+      "feature_area": "customer_support",
+      "order_value_tier": "high",
+      "device_os": "Windows",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-02-08T15:44:02.154061-05:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.622,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['chargeback']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'formal_enterprise': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'support', '24/7 live chat', 'bug report'], matched in text: ['support', 'support']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'customer support': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00013",
+    "user": {
+      "id": "user_1309_0231",
+      "name": "Vincent Smith",
+      "email": "vincent.smith800@fitzgerald.com",
+      "segment": "casual_buyer",
+      "role": "gift_buyer",
+      "tenure_months": 16,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Asia/Tokyo",
+      "persona_seed": 7868
+    },
+    "feedback": {
+      "text": "Omg I love checkout flow so much!! The checkout flow feature is literally amazing and makes everything so much easier. Keep it up!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Checkout > Guest Checkout"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "checkout_flow",
+      "order_value_tier": "medium",
+      "device_os": "Android",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-02-17T02:31:25.376257+09:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.772,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['checkout flow']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'checkout', 'guest checkout'], matched in text: ['checkout']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'checkout flow': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00014",
+    "user": {
+      "id": "user_1309_0440",
+      "name": "Jacob Howard",
+      "email": "jacob.howard302@boyd-garcia.org",
+      "segment": "casual_buyer",
+      "role": "gift_buyer",
+      "tenure_months": 8,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 8923
+    },
+    "feedback": {
+      "text": "Just wanted to say I really love returns and refunds. The product listing experience is super smooth and I recommend it to everyone. Great job!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Returns > Exchange Flow"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "returns_and_refunds",
+      "order_value_tier": "low",
+      "device_os": "iOS",
+      "region": "LATAM",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-15T07:30:17.249612-08:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.772,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=3, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['product listing']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'returns', 'exchange flow'], matched in text: ['returns']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'returns and refunds': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00015",
+    "user": {
+      "id": "user_1309_0097",
+      "name": "Joy Bishop",
+      "email": "joy.bishop162@rogers-castillo.com",
+      "segment": "power_buyer",
+      "role": "frequent_buyer",
+      "tenure_months": 33,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 1891
+    },
+    "feedback": {
+      "text": "The seller dashboard module has a clear regression \u2014 checkout flow latency has increased by roughly 3x since the last update. Profiling shows the bottleneck is in the data layer. This needs to be addressed.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Seller Dashboard > Payout Visibility"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "medium",
+      "device_os": "Android",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-30T10:20:53.572650-08:00",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.611,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='mixed' (neg=0, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['checkout flow', 'seller dashboard']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 5 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'seller dashboard', 'payout visibility'], matched in text: ['seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Scenario 'general_complaint': 0 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00016",
+    "user": {
+      "id": "user_1309_0409",
+      "name": "Amber Carpenter",
+      "email": "amber.carpenter497@reed.org",
+      "segment": "power_buyer",
+      "role": "brand_loyalist",
+      "tenure_months": 31,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 1677
+    },
+    "feedback": {
+      "text": "There's a bug in seller dashboard that's causing catalog management to fail on specific input configurations. I've reproduced it consistently and can provide a detailed bug report if needed.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Seller Dashboard > Order Notification Delay",
+        "Product > Seller Dashboard > Analytics & Reporting"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-31T15:41:05.188275-06:00",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.648,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=3, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['seller dashboard', 'catalog management']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'detailed_technical': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['bug report', 'seller dashboard', 'order notification delay', 'product'], matched in text: ['bug report', 'seller dashboard', 'seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'general_complaint': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00017",
+    "user": {
+      "id": "user_1309_0276",
+      "name": "David Hubbard",
+      "email": "david.hubbard101@davis-franklin.com",
+      "segment": "power_buyer",
+      "role": "subscription_member",
+      "tenure_months": 50,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 348
+    },
+    "feedback": {
+      "text": "After analyzing the latency spike in shipping and logistics, it's clear the conversion rate integration is broken at the API level. We're losing throughput on every request. This needs to be escalated to your infrastructure team immediately.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Shipping > Label Generation Error"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "Mobile Web",
+      "user_type": "both",
+      "feature_area": "shipping_and_logistics",
+      "order_value_tier": "low",
+      "device_os": "Android",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-18T09:31:29.259246-05:00",
+    "scenario": "angry_enterprise",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.707,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['conversion rate']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 5 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'shipping', 'label generation error'], matched in text: ['shipping']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'shipping and logistics': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'angry_enterprise': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00018",
+    "user": {
+      "id": "user_1309_0199",
+      "name": "Chad Chung",
+      "email": "chad.chung486@miller-harrison.com",
+      "segment": "smb_seller",
+      "role": "boutique_brand_owner",
+      "tenure_months": 21,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 1437
+    },
+    "feedback": {
+      "text": "Can't justify the cost with search and discovery in this state. bulk upload doesn't meet our workflow needs. Evaluating alternatives \u2014 expecting to churn next month.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Search > Missing Products",
+        "Product > Discovery > Personalized Recommendations"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Mobile Web",
+      "user_type": "seller",
+      "feature_area": "search_and_discovery",
+      "order_value_tier": "medium",
+      "device_os": "Android",
+      "region": "APAC",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-04T13:29:07.129300-05:00",
+    "scenario": "churning_smb",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.607,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=3, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['bulk upload']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'concise_business': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'search', 'missing products', 'product'], matched in text: ['search', 'discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search and discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00019",
+    "user": {
+      "id": "user_1309_0495",
+      "name": "Amanda Moran",
+      "email": "amanda.moran932@rodriguez.net",
+      "segment": "casual_buyer",
+      "role": "deal_hunter",
+      "tenure_months": 9,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 2318
+    },
+    "feedback": {
+      "text": "Honestly I've been trying to make product listings work for like 9 months and I just can't. return merchandise authorization is too confusing and too unreliable. Probably gonna cancel.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Listings > Image Quality Requirements"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Android App",
+      "user_type": "buyer",
+      "feature_area": "product_listings",
+      "order_value_tier": "low",
+      "device_os": "Android",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-10T10:53:30.912208-05:00",
+    "scenario": "churning_smb",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.764,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['product listing', 'return merchandise authorization']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['product', 'listings', 'image quality requirements'], matched in text: ['product', 'listings']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'product listings': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00020",
+    "user": {
+      "id": "user_1309_0041",
+      "name": "Danielle Young",
+      "email": "danielle.young737@church.biz",
+      "segment": "power_buyer",
+      "role": "subscription_member",
+      "tenure_months": 47,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 1634
+    },
+    "feedback": {
+      "text": "The shipping and logistics implementation is excellent \u2014 gross merchandise value performance is well-optimized and the API is clean and well-documented. Impressed with the engineering quality.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Shipping > Estimated Delivery Accuracy"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "shipping_and_logistics",
+      "order_value_tier": "medium",
+      "device_os": "macOS",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-04T06:25:23.820304-08:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.772,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['gross merchandise value']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'shipping', 'estimated delivery accuracy'], matched in text: ['shipping']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'shipping and logistics': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00021",
+    "user": {
+      "id": "user_1309_0289",
+      "name": "Mark Miller",
+      "email": "mark.miller687@norman.com",
+      "segment": "power_buyer",
+      "role": "subscription_member",
+      "tenure_months": 39,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 6606
+    },
+    "feedback": {
+      "text": "Still experiencing the shipping and logistics outage. The seller dashboard endpoint is returning 500 errors consistently. I've checked the community and hundreds of users are affected. Where's the incident postmortem?",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Shipping > Carrier Integration",
+        "User Experience > Shipping > Estimated Delivery Accuracy"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "shipping_and_logistics",
+      "order_value_tier": "low",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2025-12-30T02:24:22.403107-05:00",
+    "scenario": "support_crisis",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.587,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='mixed' (neg=0, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['seller dashboard']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'shipping', 'carrier integration', 'user experience'], matched in text: ['shipping', 'shipping']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'shipping and logistics': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'support_crisis': 1 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00022",
+    "user": {
+      "id": "user_1309_0316",
+      "name": "Karen Reed",
+      "email": "karen.reed967@wade-erickson.com",
+      "segment": "smb_seller",
+      "role": "boutique_brand_owner",
+      "tenure_months": 6,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 7792
+    },
+    "feedback": {
+      "text": "Would be great to have order fulfillment support in search and discovery. It's a gap that's affecting our adoption metrics. Happy to share our use case.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Bug Report > Search > Missing Products",
+        "User Experience > Search > Sponsored Result Density"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "search_and_discovery",
+      "order_value_tier": "enterprise",
+      "device_os": "Windows",
+      "region": "APAC",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-13T07:53:59.798722-05:00",
+    "scenario": "feature_request",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.412,
+      "grade": "D",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": false,
+          "score": 0.2,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['order fulfillment']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'concise_business': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'search', 'missing products', 'user experience'], matched in text: ['search', 'search']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search and discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'feature_request': 1 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00023",
+    "user": {
+      "id": "user_1309_0360",
+      "name": "Tara Davis",
+      "email": "tara.davis550@campbell.com",
+      "segment": "casual_buyer",
+      "role": "casual_shopper",
+      "tenure_months": 14,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 9109
+    },
+    "feedback": {
+      "text": "Ugh, returns and refunds is just not working right. Every time I try to use A+ content something goes wrong. Really frustrating honestly.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Policy & Trust > Returns > Return Window Policy"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "Android App",
+      "user_type": "both",
+      "feature_area": "returns_and_refunds",
+      "order_value_tier": "low",
+      "device_os": "Windows",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-04T04:00:59.829587-08:00",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.707,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['A+ content']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 5 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['policy & trust', 'returns', 'return window policy'], matched in text: ['returns']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'returns and refunds': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'general_complaint': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00024",
+    "user": {
+      "id": "user_1309_0054",
+      "name": "Brian Osborn",
+      "email": "brian.osborn83@moore.com",
+      "segment": "enterprise_seller",
+      "role": "enterprise_account_manager",
+      "tenure_months": 74,
+      "communication_style": "formal_enterprise",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 983
+    },
+    "feedback": {
+      "text": "The trial evaluation of search and discovery has been highly satisfactory. The SKU management capabilities align well with our compliance requirements. We are progressing toward a formal procurement review.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Product > Search > Relevance Ranking",
+        "Product > Discovery > Personalized Recommendations"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "search_and_discovery",
+      "order_value_tier": "low",
+      "device_os": "Android",
+      "region": "APAC",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-25T12:19:51.736243-05:00",
+    "scenario": "happy_trial",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.552,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='mixed' (neg=0, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['SKU management']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'formal_enterprise': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'search', 'relevance ranking', 'product'], matched in text: ['search', 'discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search and discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'happy_trial': 1 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00025",
+    "user": {
+      "id": "user_1309_0424",
+      "name": "Valerie Phillips",
+      "email": "valerie.phillips580@wilson.com",
+      "segment": "power_buyer",
+      "role": "brand_loyalist",
+      "tenure_months": 55,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 9483
+    },
+    "feedback": {
+      "text": "Still experiencing the reviews and ratings outage. The inventory sync endpoint is returning 500 errors consistently. I've checked the community and hundreds of users are affected. Where's the incident postmortem?",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Policy & Trust > Reviews > Fake Review Removal"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "reviews_and_ratings",
+      "order_value_tier": "enterprise",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-27T08:13:54.264811-06:00",
+    "scenario": "support_crisis",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.587,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='mixed' (neg=0, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['inventory sync']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['policy & trust', 'reviews', 'fake review removal'], matched in text: ['reviews']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'reviews and ratings': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'support_crisis': 1 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00026",
+    "user": {
+      "id": "user_1309_0452",
+      "name": "Thomas Armstrong",
+      "email": "thomas.armstrong770@palmer-mitchell.com",
+      "segment": "casual_buyer",
+      "role": "casual_shopper",
+      "tenure_months": 21,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/Berlin",
+      "persona_seed": 565
+    },
+    "feedback": {
+      "text": "Ugh, returns and refunds is still broken. I've reported this so many times. The seller performance score thing just doesn't work and I'm honestly thinking about canceling.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Returns > Refund Not Processed",
+        "Policy & Trust > Returns > Return Window Policy"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "Android App",
+      "user_type": "seller",
+      "feature_area": "returns_and_refunds",
+      "order_value_tier": "low",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2025-11-25T16:17:47.435155+01:00",
+    "scenario": "angry_enterprise",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.682,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['seller performance score']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'returns', 'refund not processed', 'policy & trust'], matched in text: ['returns', 'returns']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'critical': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'returns and refunds': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'angry_enterprise': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00027",
+    "user": {
+      "id": "user_1309_0052",
+      "name": "Matthew Lee",
+      "email": "matthew.lee277@norton.info",
+      "segment": "power_buyer",
+      "role": "frequent_buyer",
+      "tenure_months": 36,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 3474
+    },
+    "feedback": {
+      "text": "The seller dashboard architecture is clearly well-designed. The payout schedule system works exactly as documented and the latency is surprisingly low. This is the kind of engineering quality I was hoping to find.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Seller Dashboard > Payout Visibility"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Web",
+      "user_type": "seller",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "LATAM",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-10T17:09:24.671267-05:00",
+    "scenario": "happy_trial",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.651,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='mixed' (neg=0, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['seller dashboard', 'payout schedule']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'seller dashboard', 'payout visibility'], matched in text: ['seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Scenario 'happy_trial': 0 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00028",
+    "user": {
+      "id": "user_1309_0377",
+      "name": "Danny Smith",
+      "email": "danny.smith214@brown.com",
+      "segment": "enterprise_seller",
+      "role": "marketplace_manager",
+      "tenure_months": 79,
+      "communication_style": "formal_enterprise",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 1505
+    },
+    "feedback": {
+      "text": "Pursuant to our service agreement, the ongoing returns and refunds failure constitutes a material breach. The last-mile delivery disruption has been documented across our production environment for 79 months. We require immediate escalation to your executive team.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Returns > Return Label Generation",
+        "Bug Report > Returns > Refund Not Processed"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "Web",
+      "user_type": "buyer",
+      "feature_area": "returns_and_refunds",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-06T16:38:29.139566-05:00",
+    "scenario": "angry_enterprise",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.732,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['last-mile delivery']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'formal_enterprise': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'returns', 'return label generation', 'bug report'], matched in text: ['returns', 'returns']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'returns and refunds': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'angry_enterprise': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00029",
+    "user": {
+      "id": "user_1309_0418",
+      "name": "John Harrison",
+      "email": "john.harrison865@rogers.com",
+      "segment": "power_buyer",
+      "role": "subscription_member",
+      "tenure_months": 69,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 6663
+    },
+    "feedback": {
+      "text": "The shipping and logistics architecture is clearly well-designed. The last-mile delivery system works exactly as documented and the latency is surprisingly low. This is the kind of engineering quality I was hoping to find.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Shipping > Same-Day Delivery Options"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "iOS App",
+      "user_type": "seller",
+      "feature_area": "shipping_and_logistics",
+      "order_value_tier": "low",
+      "device_os": "Android",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-24T04:51:00.994754-05:00",
+    "scenario": "happy_trial",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.602,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='mixed' (neg=0, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['last-mile delivery']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'shipping', 'same-day delivery options'], matched in text: ['shipping']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'shipping and logistics': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Scenario 'happy_trial': 0 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00030",
+    "user": {
+      "id": "user_1309_0260",
+      "name": "Amanda Cooper",
+      "email": "amanda.cooper140@brown.com",
+      "segment": "power_buyer",
+      "role": "brand_loyalist",
+      "tenure_months": 35,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/Berlin",
+      "persona_seed": 8258
+    },
+    "feedback": {
+      "text": "After monitoring seller dashboard performance for 35 months, the degradation is undeniable. The order management system integration has an error rate that's completely unacceptable for production use. We're migrating to an alternative.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Seller Dashboard > Analytics & Reporting",
+        "Bug Report > Seller Dashboard > Order Notification Delay"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Web",
+      "user_type": "seller",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "low",
+      "device_os": "Windows",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-07T21:27:52.726537+01:00",
+    "scenario": "churning_smb",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.748,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['seller dashboard', 'order management system']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['product', 'seller dashboard', 'analytics & reporting', 'bug report'], matched in text: ['product', 'seller dashboard', 'seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00031",
+    "user": {
+      "id": "user_1309_0189",
+      "name": "Jordan Larson",
+      "email": "jordan.larson204@holmes.net",
+      "segment": "smb_seller",
+      "role": "small_business_seller",
+      "tenure_months": 28,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Denver",
+      "persona_seed": 7027
+    },
+    "feedback": {
+      "text": "Would be great to have SKU management support in checkout flow. It's a gap that's affecting our adoption metrics. Happy to share our use case.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Performance > Checkout > Slow Page Load"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Android App",
+      "user_type": "both",
+      "feature_area": "checkout_flow",
+      "order_value_tier": "high",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-02-05T06:16:16.876351-07:00",
+    "scenario": "feature_request",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.461,
+      "grade": "D",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": false,
+          "score": 0.2,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['checkout flow', 'SKU management']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'concise_business': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['performance', 'checkout', 'slow page load'], matched in text: ['checkout']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'checkout flow': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'feature_request': 1 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00032",
+    "user": {
+      "id": "user_1309_0275",
+      "name": "Susan Nelson",
+      "email": "susan.nelson675@marshall.com",
+      "segment": "power_buyer",
+      "role": "subscription_member",
+      "tenure_months": 67,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 3042
+    },
+    "feedback": {
+      "text": "Really appreciate how the returns and refunds system handles payout schedule \u2014 the throughput is impressive and the latency is consistently low. Great technical execution.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Returns > Exchange Flow",
+        "Bug Report > Returns > Refund Not Processed"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "Android App",
+      "user_type": "buyer",
+      "feature_area": "returns_and_refunds",
+      "order_value_tier": "low",
+      "device_os": "iOS",
+      "region": "APAC",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-02-09T08:15:44.502692-05:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.747,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['payout schedule']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'returns', 'exchange flow', 'bug report'], matched in text: ['returns', 'returns']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'returns and refunds': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'positive_feedback': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00033",
+    "user": {
+      "id": "user_1309_0151",
+      "name": "Brian Lewis",
+      "email": "brian.lewis104@hickman-waller.com",
+      "segment": "smb_seller",
+      "role": "boutique_brand_owner",
+      "tenure_months": 35,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 6683
+    },
+    "feedback": {
+      "text": "Would be great to have return merchandise authorization support in customer support. It's a gap that's affecting our adoption metrics. Happy to share our use case.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "User Experience > Support > Response Time",
+        "Bug Report > Support > Chat Widget Not Loading"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "customer_support",
+      "order_value_tier": "medium",
+      "device_os": "macOS",
+      "region": "Europe",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-17T03:16:12.937787-05:00",
+    "scenario": "feature_request",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.412,
+      "grade": "D",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": false,
+          "score": 0.2,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['return merchandise authorization']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'concise_business': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'support', 'response time', 'bug report'], matched in text: ['support', 'support']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'customer support': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'feature_request': 1 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00034",
+    "user": {
+      "id": "user_1309_0220",
+      "name": "Aaron Johnson",
+      "email": "aaron.johnson35@schmidt.com",
+      "segment": "power_buyer",
+      "role": "frequent_buyer",
+      "tenure_months": 14,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 4244
+    },
+    "feedback": {
+      "text": "After monitoring seller dashboard performance for 14 months, the degradation is undeniable. The loyalty points integration has an error rate that's completely unacceptable for production use. We're migrating to an alternative.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Seller Dashboard > Analytics & Reporting"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Android App",
+      "user_type": "buyer",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "medium",
+      "device_os": "Android",
+      "region": "APAC",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-11T16:49:27.416249-08:00",
+    "scenario": "churning_smb",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.764,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['seller dashboard', 'loyalty points']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['product', 'seller dashboard', 'analytics & reporting'], matched in text: ['product', 'seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00035",
+    "user": {
+      "id": "user_1309_0339",
+      "name": "Sara Mercado",
+      "email": "sara.mercado997@vaughn.com",
+      "segment": "smb_seller",
+      "role": "artisan_seller",
+      "tenure_months": 28,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 1801
+    },
+    "feedback": {
+      "text": "Can't justify the cost with product listings in this state. carrier integration doesn't meet our workflow needs. Evaluating alternatives \u2014 expecting to churn next month.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Listings > Listing Removed Incorrectly"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "iOS App",
+      "user_type": "seller",
+      "feature_area": "product_listings",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-03T08:20:10.157202-05:00",
+    "scenario": "churning_smb",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.656,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=3, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['product listing', 'carrier integration']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'concise_business': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'listings', 'listing removed incorrectly'], matched in text: ['listings']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'product listings': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00036",
+    "user": {
+      "id": "user_1309_0312",
+      "name": "Mariah Jones",
+      "email": "mariah.jones65@rhodes.com",
+      "segment": "enterprise_seller",
+      "role": "marketplace_manager",
+      "tenure_months": 66,
+      "communication_style": "formal_enterprise",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 9691
+    },
+    "feedback": {
+      "text": "Following our deployment of order management, we wish to acknowledge the excellent sponsored placement functionality. It has met all contractual requirements and we are progressing toward expansion.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Orders > Tracking Transparency"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Android App",
+      "user_type": "seller",
+      "feature_area": "order_management",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-20T09:28:54.170479-05:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.639,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['sponsored placement']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'formal_enterprise': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['user experience', 'orders', 'tracking transparency'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'order management': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'positive_feedback': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00037",
+    "user": {
+      "id": "user_1309_0112",
+      "name": "Michelle Wells",
+      "email": "michelle.wells714@clark-perry.biz",
+      "segment": "smb_seller",
+      "role": "small_business_seller",
+      "tenure_months": 24,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 7545
+    },
+    "feedback": {
+      "text": "Reporting an issue with order management. return merchandise authorization is unreliable and it's affecting our team's productivity. Please prioritize.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Feature Request > Orders > Batch Order Processing",
+        "Bug Report > Orders > Wrong Status Displayed"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "Web",
+      "user_type": "seller",
+      "feature_area": "order_management",
+      "order_value_tier": "medium",
+      "device_os": "macOS",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-05T09:37:41.021055-08:00",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.529,
+      "grade": "D",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='mixed' (neg=0, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['return merchandise authorization']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'concise_business': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['feature request', 'orders', 'batch order processing', 'bug report'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'order management': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Scenario 'general_complaint': 0 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00038",
+    "user": {
+      "id": "user_1309_0368",
+      "name": "Benjamin Miles",
+      "email": "benjamin.miles530@parker.com",
+      "segment": "new_seller",
+      "role": "reseller",
+      "tenure_months": 2,
+      "communication_style": "emotional_reactive",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 2991
+    },
+    "feedback": {
+      "text": "Completely devastated that promotions and ads is still broken. The checkout flow problem is ruining everything. Why isn't anyone fixing this? So many people are affected!",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Promotions > Coupon Application",
+        "Bug Report > Ads > Campaign Not Spending"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "Android App",
+      "user_type": "both",
+      "feature_area": "promotions_and_ads",
+      "order_value_tier": "low",
+      "device_os": "Windows",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-27T02:01:43.804742-08:00",
+    "scenario": "support_crisis",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.682,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['checkout flow']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'emotional_reactive': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'promotions', 'coupon application', 'bug report'], matched in text: ['promotions', 'ads']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'critical': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'promotions and ads': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'support_crisis': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00039",
+    "user": {
+      "id": "user_1309_0225",
+      "name": "Steven Cohen",
+      "email": "steven.cohen400@nelson.com",
+      "segment": "casual_buyer",
+      "role": "deal_hunter",
+      "tenure_months": 22,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 8745
+    },
+    "feedback": {
+      "text": "Wow I'm honestly so impressed with seller dashboard! The payout schedule thing is really cool and I had no idea this existed. Definitely staying after the trial!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Seller Dashboard > Inventory Sync Failure"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "Web",
+      "user_type": "buyer",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "high",
+      "device_os": "iOS",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-01T14:04:22.957251-05:00",
+    "scenario": "happy_trial",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.701,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='neutral' (neg=0, pos=1, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['seller dashboard', 'payout schedule']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'seller dashboard', 'inventory sync failure'], matched in text: ['seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 4 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00040",
+    "user": {
+      "id": "user_1309_0208",
+      "name": "Kevin Davis",
+      "email": "kevin.davis56@robles.org",
+      "segment": "enterprise_seller",
+      "role": "marketplace_manager",
+      "tenure_months": 94,
+      "communication_style": "formal_enterprise",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 8912
+    },
+    "feedback": {
+      "text": "Pursuant to our service agreement, the ongoing search and discovery failure constitutes a material breach. The chargeback disruption has been documented across our production environment for 94 months. We require immediate escalation to your executive team.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Search > Sponsored Result Density",
+        "Product > Search > Relevance Ranking"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "Android App",
+      "user_type": "buyer",
+      "feature_area": "search_and_discovery",
+      "order_value_tier": "medium",
+      "device_os": "macOS",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-06T01:03:07.648697-08:00",
+    "scenario": "angry_enterprise",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.749,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['chargeback']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'formal_enterprise': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['user experience', 'search', 'sponsored result density', 'product'], matched in text: ['search', 'product', 'search']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search and discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'angry_enterprise': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00041",
+    "user": {
+      "id": "user_1309_0152",
+      "name": "Angela Jensen",
+      "email": "angela.jensen460@gutierrez.com",
+      "segment": "smb_seller",
+      "role": "boutique_brand_owner",
+      "tenure_months": 19,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 4633
+    },
+    "feedback": {
+      "text": "seller dashboard is working great. order fulfillment saves us real time and the team adoption has been smooth. Excellent product.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Seller Dashboard > Inventory Sync Failure",
+        "Feature Request > Seller Dashboard > Bulk Edit Listings"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Web",
+      "user_type": "both",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "medium",
+      "device_os": "Android",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-13T10:30:42.777549-08:00",
+    "scenario": "positive_feedback",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.821,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=3, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['order fulfillment', 'seller dashboard']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'concise_business': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'seller dashboard', 'inventory sync failure', 'feature request'], matched in text: ['seller dashboard', 'seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00042",
+    "user": {
+      "id": "user_1309_0015",
+      "name": "William Thompson",
+      "email": "william.thompson800@martinez.com",
+      "segment": "smb_seller",
+      "role": "boutique_brand_owner",
+      "tenure_months": 12,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 5886
+    },
+    "feedback": {
+      "text": "Would be great to have order fulfillment support in seller dashboard. It's a gap that's affecting our adoption metrics. Happy to share our use case.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Bug Report > Seller Dashboard > Order Notification Delay",
+        "Product > Seller Dashboard > Analytics & Reporting"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "iOS App",
+      "user_type": "seller",
+      "feature_area": "seller_dashboard",
+      "order_value_tier": "low",
+      "device_os": "Android",
+      "region": "North America",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-02-04T00:04:19.940166-08:00",
+    "scenario": "feature_request",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.656,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=3 expects 'neutral', declared='neutral', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.4878048780487805,
+          "detail": "Matched 2 terms from pool of 41: ['order fulfillment', 'seller dashboard']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'concise_business': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'seller dashboard', 'order notification delay', 'product'], matched in text: ['seller dashboard', 'seller dashboard']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'seller dashboard': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'feature_request': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00043",
+    "user": {
+      "id": "user_1309_0219",
+      "name": "Jacqueline Martin",
+      "email": "jacqueline.martin547@williams.com",
+      "segment": "power_buyer",
+      "role": "subscription_member",
+      "tenure_months": 25,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 7644
+    },
+    "feedback": {
+      "text": "After analyzing the latency spike in search and discovery, it's clear the chargeback integration is broken at the API level. We're losing throughput on every request. This needs to be escalated to your infrastructure team immediately.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Search > Sponsored Result Density",
+        "Feature Request > Search > Filter by Sustainability"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "Web",
+      "user_type": "buyer",
+      "feature_area": "search_and_discovery",
+      "order_value_tier": "low",
+      "device_os": "Android",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-02-19T08:59:46.160533-05:00",
+    "scenario": "angry_enterprise",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.707,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['chargeback']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 5 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'search', 'sponsored result density', 'feature request'], matched in text: ['search', 'search']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search and discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'angry_enterprise': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00044",
+    "user": {
+      "id": "user_1309_0240",
+      "name": "Thomas Lin",
+      "email": "thomas.lin465@daniel.biz",
+      "segment": "casual_buyer",
+      "role": "deal_hunter",
+      "tenure_months": 20,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 4461
+    },
+    "feedback": {
+      "text": "Ugh, customer support is just not working right. Every time I try to use inventory sync something goes wrong. Really frustrating honestly.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Support > Chat Widget Not Loading"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "Web",
+      "user_type": "buyer",
+      "feature_area": "customer_support",
+      "order_value_tier": "low",
+      "device_os": "iOS",
+      "region": "LATAM",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2025-11-26T10:23:28.812445-05:00",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.707,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['inventory sync']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 5 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'support', 'chat widget not loading'], matched in text: ['support']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'customer support': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'general_complaint': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00045",
+    "user": {
+      "id": "user_1309_0010",
+      "name": "Jason Gutierrez DVM",
+      "email": "jason.gutierrez.dvm391@burch.net",
+      "segment": "power_buyer",
+      "role": "frequent_buyer",
+      "tenure_months": 62,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/Berlin",
+      "persona_seed": 9366
+    },
+    "feedback": {
+      "text": "Impressive \u2014 the returns and refunds performance is well above what I benchmarked against competitors. The catalog management integration is seamless and the API response times are excellent. Definitely upgrading after the trial.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Returns > Return Label Generation"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "returns_and_refunds",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-19T13:50:45.764668+01:00",
+    "scenario": "happy_trial",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.772,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['catalog management']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'returns', 'return label generation'], matched in text: ['returns']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'returns and refunds': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00046",
+    "user": {
+      "id": "user_1309_0083",
+      "name": "Julie Allen",
+      "email": "julie.allen36@johnson.info",
+      "segment": "casual_buyer",
+      "role": "casual_shopper",
+      "tenure_months": 15,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Denver",
+      "persona_seed": 7188
+    },
+    "feedback": {
+      "text": "Ugh, search and discovery is just not working right. Every time I try to use click-through rate something goes wrong. Really frustrating honestly.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Discovery > Personalized Recommendations"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "search_and_discovery",
+      "order_value_tier": "medium",
+      "device_os": "macOS",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-09T08:28:59.966364-07:00",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.707,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['click-through rate']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 5 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'discovery', 'personalized recommendations'], matched in text: ['discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search and discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'general_complaint': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00047",
+    "user": {
+      "id": "user_1309_0321",
+      "name": "Sharon Stevens",
+      "email": "sharon.stevens420@garcia.com",
+      "segment": "power_buyer",
+      "role": "subscription_member",
+      "tenure_months": 70,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Asia/Kolkata",
+      "persona_seed": 235
+    },
+    "feedback": {
+      "text": "There's a bug in shipping and logistics that's causing escrow payment to fail on specific input configurations. I've reproduced it consistently and can provide a detailed bug report if needed.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Shipping > Estimated Delivery Accuracy",
+        "Feature Request > Shipping > Same-Day Delivery Options"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS App",
+      "user_type": "seller",
+      "feature_area": "shipping_and_logistics",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "MENA",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-27T17:44:58.103643+05:30",
+    "scenario": "general_complaint",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.582,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=3, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['escrow payment']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'detailed_technical': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'shipping', 'estimated delivery accuracy', 'feature request'], matched in text: ['shipping', 'shipping']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'shipping and logistics': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'general_complaint': 3 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00048",
+    "user": {
+      "id": "user_1309_0259",
+      "name": "Christopher Gonzalez DDS",
+      "email": "christopher.gonzalez.dds260@hodge.info",
+      "segment": "casual_buyer",
+      "role": "deal_hunter",
+      "tenure_months": 22,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 7607
+    },
+    "feedback": {
+      "text": "I really wanted to love this but order management keeps letting me down. I just don't think dispute resolution works the way it should. Looking at other options now.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Orders > Automated Returns Flow"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS App",
+      "user_type": "buyer",
+      "feature_area": "order_management",
+      "order_value_tier": "medium",
+      "device_os": "iOS",
+      "region": "LATAM",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-18T16:17:55.793798-08:00",
+    "scenario": "churning_smb",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.479,
+      "grade": "D",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['dispute resolution']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['product', 'orders', 'automated returns flow'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'order management': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Scenario 'churning_smb': 0 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_ecommerce_42_00049",
+    "user": {
+      "id": "user_1309_0267",
+      "name": "James Copeland",
+      "email": "james.copeland998@steele-walker.com",
+      "segment": "power_buyer",
+      "role": "brand_loyalist",
+      "tenure_months": 70,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/London",
+      "persona_seed": 8281
+    },
+    "feedback": {
+      "text": "Impressive \u2014 the payments performance is well above what I benchmarked against competitors. The buyer protection integration is seamless and the API response times are excellent. Definitely upgrading after the trial.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Billing & Payments > Fees > Marketplace Commission"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "Android App",
+      "user_type": "both",
+      "feature_area": "payments",
+      "order_value_tier": "medium",
+      "device_os": "Windows",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-15T17:06:04.148344+00:00",
+    "scenario": "happy_trial",
+    "industry": "ecommerce",
+    "company_name": "ShopNest",
+    "coherence_validation": {
+      "overall_score": 0.739,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.24390243902439024,
+          "detail": "Matched 1 terms from pool of 41: ['buyer protection']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['billing & payments', 'fees', 'marketplace commission'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'payments': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  }
+]

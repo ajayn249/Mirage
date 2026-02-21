@@ -1,0 +1,307 @@
+industry: music_streaming
+company_name: StreamFlow
+
+use_cases:
+  - Product feedback
+  - User experience
+  - Feature requests
+  - Bug reports
+  - Subscription & billing
+
+# ─────────────────────────────────────────────────────────────────────────────
+# USER POOLS
+# ─────────────────────────────────────────────────────────────────────────────
+user_pools:
+  - id: free_casual
+    segment: free
+    roles:
+      - casual_listener
+      - playlist_follower
+      - weekend_listener
+    communication_style: casual_consumer
+    tenure_range: [1, 12]
+    weight: 0.30
+
+  - id: premium_power
+    segment: premium
+    roles:
+      - playlist_curator
+      - power_listener
+      - music_enthusiast
+      - audiophile
+    communication_style: detailed_technical
+    tenure_range: [6, 60]
+    weight: 0.40
+
+  - id: artist_creator
+    segment: premium
+    roles:
+      - independent_artist
+      - content_creator
+      - music_producer
+    communication_style: emotional_reactive
+    tenure_range: [3, 36]
+    weight: 0.15
+
+  - id: family_plan
+    segment: family
+    roles:
+      - family_account_manager
+      - parent_user
+    communication_style: concise_business
+    tenure_range: [12, 72]
+    weight: 0.10
+
+  - id: student_plan
+    segment: student
+    roles:
+      - student_listener
+      - campus_dj
+    communication_style: casual_consumer
+    tenure_range: [1, 24]
+    weight: 0.05
+
+# ─────────────────────────────────────────────────────────────────────────────
+# METADATA SCHEMA
+# ─────────────────────────────────────────────────────────────────────────────
+metadata_schema:
+  csat_score:
+    type: int
+    range: [1, 5]
+
+  platform:
+    type: enum
+    values: [iOS, Android, Web, Desktop, CarPlay, SmartSpeaker]
+    weights: [0.38, 0.32, 0.14, 0.10, 0.04, 0.02]
+
+  subscription_tier:
+    type: enum
+    values: [free, premium_individual, premium_family, premium_student]
+    weights: [0.35, 0.45, 0.12, 0.08]
+
+  feature_area:
+    type: enum
+    values:
+      - discovery
+      - playlists
+      - podcasts
+      - social
+      - audio_quality
+      - offline_sync
+      - search
+      - artist_tools
+      - radio
+      - billing
+    weights: [0.22, 0.22, 0.14, 0.09, 0.09, 0.08, 0.06, 0.04, 0.04, 0.02]
+
+  app_version:
+    type: enum
+    values: ["8.9.2", "8.9.1", "8.8.4", "8.8.3"]
+    weights: [0.50, 0.25, 0.15, 0.10]
+
+  region:
+    type: enum
+    values: [North America, Europe, APAC, LATAM]
+    weights: [0.50, 0.25, 0.15, 0.10]
+
+# ─────────────────────────────────────────────────────────────────────────────
+# CORRELATION RULES
+# ─────────────────────────────────────────────────────────────────────────────
+correlation_rules:
+  - name: csat_to_sentiment_negative
+    when:
+      csat_score: {range: [1, 2]}
+    then:
+      sentiment: negative
+      priority: [high, critical]
+
+  - name: csat_to_sentiment_neutral
+    when:
+      csat_score: {range: [3, 3]}
+    then:
+      sentiment: [neutral, mixed]
+      priority: [medium, low]
+
+  - name: csat_to_sentiment_positive
+    when:
+      csat_score: {range: [4, 5]}
+    then:
+      sentiment: positive
+      priority: low
+
+# ─────────────────────────────────────────────────────────────────────────────
+# SCENARIOS
+# ─────────────────────────────────────────────────────────────────────────────
+scenarios:
+  angry_enterprise:
+    weight: 0.10
+    description: "Premium subscriber experiencing a critical platform failure impacting their daily listening routine"
+    csat_range: [1, 2]
+    sentiment: negative
+    priority: critical
+    preferred_segment: premium_power
+
+  happy_trial:
+    weight: 0.18
+    description: "New user discovering StreamFlow's discovery algorithm and playlist features for the first time"
+    csat_range: [4, 5]
+    sentiment: positive
+    priority: low
+    preferred_segment: free_casual
+
+  churning_smb:
+    weight: 0.10
+    description: "Long-term premium subscriber evaluating cancellation due to degraded experience or competitor appeal"
+    csat_range: [1, 3]
+    sentiment: negative
+    priority: high
+    preferred_segment: premium_power
+
+  feature_request:
+    weight: 0.25
+    description: "Power user or artist requesting a specific missing capability they need for their workflow"
+    csat_range: [3, 4]
+    sentiment: neutral
+    priority: medium
+    preferred_segment: premium_power
+
+  support_crisis:
+    weight: 0.08
+    description: "Widespread offline sync or playback bug affecting many users simultaneously"
+    csat_range: [1, 2]
+    sentiment: negative
+    priority: critical
+    cluster: true
+
+  general_complaint:
+    weight: 0.15
+    description: "Regular user reporting a frustrating experience with a specific feature"
+    csat_range: [2, 3]
+    sentiment: negative
+    priority: medium
+
+  positive_feedback:
+    weight: 0.14
+    description: "Satisfied user praising a feature they love and recommending the product"
+    csat_range: [4, 5]
+    sentiment: positive
+    priority: low
+
+# ─────────────────────────────────────────────────────────────────────────────
+# TAXONOMY
+# ─────────────────────────────────────────────────────────────────────────────
+taxonomy:
+  roots:
+    - Product
+    - User Experience
+    - Feature Request
+    - Bug Report
+    - Performance
+    - Billing & Account
+  subtaxonomy:
+    discovery:
+      - "Product > Discovery > Recommendation Quality"
+      - "Product > Discovery > Diversity of Suggestions"
+      - "Product > Discovery > New Music Discovery"
+      - "Bug Report > Discovery > Wrong Recommendations"
+      - "User Experience > Discovery > Daily Mix"
+      - "Feature Request > Discovery > Cross-Genre Blending"
+
+    playlists:
+      - "Product > Playlists > Collaborative Playlists"
+      - "Product > Playlists > AI-Generated Playlists"
+      - "User Experience > Playlists > Management & Sorting"
+      - "Bug Report > Playlists > Sync Issues"
+      - "Feature Request > Playlists > Smart Reordering"
+      - "Bug Report > Playlists > Songs Disappearing"
+
+    podcasts:
+      - "Product > Podcasts > Episode Recommendations"
+      - "Product > Podcasts > Playback Controls"
+      - "Feature Request > Podcasts > Chapter Support"
+      - "Bug Report > Podcasts > Download Failures"
+      - "User Experience > Podcasts > Queue Management"
+
+    social:
+      - "Product > Social > Friend Activity Feed"
+      - "Feature Request > Social > Collaborative Listening"
+      - "Product > Social > Blend Playlists"
+      - "User Experience > Social > Profile Discovery"
+
+    audio_quality:
+      - "Product > Audio Quality > Lossless Audio"
+      - "Bug Report > Audio Quality > Crackling & Artifacts"
+      - "Feature Request > Audio Quality > Spatial Audio"
+      - "Performance > Audio Quality > Buffering Issues"
+
+    offline_sync:
+      - "Bug Report > Offline Sync > Downloads Not Working"
+      - "Bug Report > Offline Sync > Songs Not Available Offline"
+      - "Performance > Offline Sync > Slow Download Speed"
+      - "User Experience > Offline Sync > Storage Management"
+
+    search:
+      - "User Experience > Search > Inaccurate Results"
+      - "Feature Request > Search > Filter by BPM / Key"
+      - "Bug Report > Search > Missing Artists"
+
+    artist_tools:
+      - "Product > Artist Tools > Canvas Feature"
+      - "Feature Request > Artist Tools > Analytics Dashboard"
+      - "Product > Artist Tools > Promotional Cards"
+      - "Bug Report > Artist Tools > Stream Count Discrepancy"
+
+    radio:
+      - "Product > Radio > Song Radio Accuracy"
+      - "User Experience > Radio > Too Much Repetition"
+      - "Feature Request > Radio > Genre-Based Stations"
+
+    billing:
+      - "Billing & Account > Subscription > Unexpected Charge"
+      - "Billing & Account > Subscription > Downgrade Issues"
+      - "Bug Report > Billing > Payment Failed"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# INDUSTRY TERMINOLOGY
+# ─────────────────────────────────────────────────────────────────────────────
+terminology:
+  - playlist algorithm
+  - discovery engine
+  - collaborative playlist
+  - recommendation engine
+  - listening history
+  - Release Radar
+  - Daily Mix
+  - Song Radio
+  - Artist Radio
+  - crossfade
+  - gapless playback
+  - offline sync
+  - download queue
+  - explicit filter
+  - normalized volume
+  - lossless audio
+  - podcast chapters
+  - episode queue
+  - sleep timer
+  - car mode
+  - Social Queue
+  - Blend playlist
+  - canvas feature
+  - curated playlist
+  - mood-based playlist
+  - algorithmic playlist
+  - streaming quality
+  - bitrate
+  - Discover Weekly
+  - Made For You
+  - track credits
+  - real-time lyrics
+  - group session
+  - lyrics sync
+  - artist bio
+  - new releases hub
+  - library sorting
+  - smart shuffle
+  - enhanced playlist
+  - editorial playlist

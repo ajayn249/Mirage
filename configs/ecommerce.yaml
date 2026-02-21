@@ -1,0 +1,329 @@
+industry: ecommerce
+company_name: ShopNest
+
+use_cases:
+  - Buyer experience
+  - Seller experience
+  - Order & fulfillment
+  - Returns & refunds
+  - Platform & search
+
+# ─────────────────────────────────────────────────────────────────────────────
+# USER POOLS
+# ─────────────────────────────────────────────────────────────────────────────
+user_pools:
+  - id: casual_buyer
+    segment: consumer
+    roles:
+      - casual_shopper
+      - deal_hunter
+      - gift_buyer
+    communication_style: casual_consumer
+    tenure_range: [1, 24]
+    weight: 0.35
+
+  - id: power_buyer
+    segment: premium
+    roles:
+      - frequent_buyer
+      - subscription_member
+      - brand_loyalist
+    communication_style: detailed_technical
+    tenure_range: [12, 72]
+    weight: 0.25
+
+  - id: smb_seller
+    segment: smb
+    roles:
+      - small_business_seller
+      - boutique_brand_owner
+      - artisan_seller
+    communication_style: concise_business
+    tenure_range: [6, 48]
+    weight: 0.20
+
+  - id: enterprise_seller
+    segment: enterprise
+    roles:
+      - marketplace_manager
+      - enterprise_account_manager
+      - supply_chain_director
+    communication_style: formal_enterprise
+    tenure_range: [18, 96]
+    weight: 0.12
+
+  - id: new_seller
+    segment: startup
+    roles:
+      - new_seller
+      - dropshipper
+      - reseller
+    communication_style: emotional_reactive
+    tenure_range: [1, 12]
+    weight: 0.08
+
+# ─────────────────────────────────────────────────────────────────────────────
+# METADATA SCHEMA
+# ─────────────────────────────────────────────────────────────────────────────
+metadata_schema:
+  csat_score:
+    type: int
+    range: [1, 5]
+
+  platform:
+    type: enum
+    values: [iOS App, Android App, Web, Mobile Web]
+    weights: [0.35, 0.30, 0.25, 0.10]
+
+  user_type:
+    type: enum
+    values: [buyer, seller, both]
+    weights: [0.55, 0.35, 0.10]
+
+  feature_area:
+    type: enum
+    values:
+      - checkout_flow
+      - search_and_discovery
+      - seller_dashboard
+      - order_management
+      - returns_and_refunds
+      - product_listings
+      - payments
+      - shipping_and_logistics
+      - reviews_and_ratings
+      - customer_support
+      - promotions_and_ads
+      - account_and_security
+    weights: [0.18, 0.15, 0.13, 0.12, 0.10, 0.09, 0.07, 0.06, 0.04, 0.03, 0.02, 0.01]
+
+  order_value_tier:
+    type: enum
+    values: [low, medium, high, enterprise]
+    weights: [0.40, 0.35, 0.18, 0.07]
+
+  device_os:
+    type: enum
+    values: [iOS, Android, Windows, macOS]
+    weights: [0.40, 0.35, 0.15, 0.10]
+
+  region:
+    type: enum
+    values: [North America, Europe, APAC, LATAM, MENA]
+    weights: [0.45, 0.25, 0.18, 0.08, 0.04]
+
+# ─────────────────────────────────────────────────────────────────────────────
+# CORRELATION RULES
+# ─────────────────────────────────────────────────────────────────────────────
+correlation_rules:
+  - name: csat_to_sentiment_negative
+    when:
+      csat_score: {range: [1, 2]}
+    then:
+      sentiment: negative
+      priority: [high, critical]
+
+  - name: csat_to_sentiment_neutral
+    when:
+      csat_score: {range: [3, 3]}
+    then:
+      sentiment: [neutral, mixed]
+      priority: [medium, low]
+
+  - name: csat_to_sentiment_positive
+    when:
+      csat_score: {range: [4, 5]}
+    then:
+      sentiment: positive
+      priority: low
+
+# ─────────────────────────────────────────────────────────────────────────────
+# SCENARIOS
+# ─────────────────────────────────────────────────────────────────────────────
+scenarios:
+  angry_enterprise:
+    weight: 0.10
+    description: "Enterprise seller experiencing a critical issue with their seller dashboard or fulfillment SLA that is costing them revenue"
+    csat_range: [1, 2]
+    sentiment: negative
+    priority: critical
+    preferred_segment: enterprise
+
+  happy_trial:
+    weight: 0.18
+    description: "New buyer or seller discovering ShopNest and delighted by the onboarding experience and checkout flow"
+    csat_range: [4, 5]
+    sentiment: positive
+    priority: low
+    preferred_segment: consumer
+
+  churning_smb:
+    weight: 0.10
+    description: "SMB seller considering leaving the platform due to fees, support issues, or better alternatives"
+    csat_range: [1, 3]
+    sentiment: negative
+    priority: high
+    preferred_segment: smb
+
+  feature_request:
+    weight: 0.22
+    description: "Power seller or buyer requesting a specific capability missing from the platform"
+    csat_range: [3, 4]
+    sentiment: neutral
+    priority: medium
+    preferred_segment: smb_seller
+
+  support_crisis:
+    weight: 0.08
+    description: "Widespread checkout or payment processing bug affecting multiple sellers simultaneously"
+    csat_range: [1, 2]
+    sentiment: negative
+    priority: critical
+    cluster: true
+
+  general_complaint:
+    weight: 0.17
+    description: "Buyer or seller experiencing a frustrating but non-critical issue with an order or listing"
+    csat_range: [2, 3]
+    sentiment: negative
+    priority: medium
+
+  positive_feedback:
+    weight: 0.15
+    description: "Satisfied buyer praising a smooth purchase experience or seller praising growth tools"
+    csat_range: [4, 5]
+    sentiment: positive
+    priority: low
+
+# ─────────────────────────────────────────────────────────────────────────────
+# TAXONOMY
+# ─────────────────────────────────────────────────────────────────────────────
+taxonomy:
+  roots:
+    - Product
+    - User Experience
+    - Feature Request
+    - Bug Report
+    - Performance
+    - Policy & Trust
+    - Billing & Payments
+  subtaxonomy:
+    checkout_flow:
+      - "User Experience > Checkout > Guest Checkout"
+      - "Bug Report > Checkout > Payment Declined Erroneously"
+      - "Bug Report > Checkout > Cart Items Disappearing"
+      - "Feature Request > Checkout > One-Click Purchase"
+      - "Performance > Checkout > Slow Page Load"
+
+    search_and_discovery:
+      - "Product > Search > Relevance Ranking"
+      - "Bug Report > Search > Missing Products"
+      - "Feature Request > Search > Filter by Sustainability"
+      - "User Experience > Search > Sponsored Result Density"
+      - "Product > Discovery > Personalized Recommendations"
+
+    seller_dashboard:
+      - "Product > Seller Dashboard > Analytics & Reporting"
+      - "Bug Report > Seller Dashboard > Inventory Sync Failure"
+      - "Feature Request > Seller Dashboard > Bulk Edit Listings"
+      - "User Experience > Seller Dashboard > Payout Visibility"
+      - "Bug Report > Seller Dashboard > Order Notification Delay"
+
+    order_management:
+      - "User Experience > Orders > Tracking Transparency"
+      - "Bug Report > Orders > Wrong Status Displayed"
+      - "Feature Request > Orders > Batch Order Processing"
+      - "Product > Orders > Automated Returns Flow"
+
+    returns_and_refunds:
+      - "User Experience > Returns > Return Label Generation"
+      - "Bug Report > Returns > Refund Not Processed"
+      - "Policy & Trust > Returns > Return Window Policy"
+      - "Feature Request > Returns > Exchange Flow"
+
+    product_listings:
+      - "Product > Listings > Image Quality Requirements"
+      - "Bug Report > Listings > Listing Removed Incorrectly"
+      - "Feature Request > Listings > Video Demos"
+      - "User Experience > Listings > Variation Management"
+
+    payments:
+      - "Billing & Payments > Fees > Marketplace Commission"
+      - "Bug Report > Payments > Payout Delayed"
+      - "Feature Request > Payments > Cryptocurrency Support"
+      - "Policy & Trust > Payments > Buyer Protection"
+
+    shipping_and_logistics:
+      - "Product > Shipping > Carrier Integration"
+      - "Bug Report > Shipping > Label Generation Error"
+      - "Feature Request > Shipping > Same-Day Delivery Options"
+      - "User Experience > Shipping > Estimated Delivery Accuracy"
+
+    reviews_and_ratings:
+      - "Policy & Trust > Reviews > Fake Review Removal"
+      - "Feature Request > Reviews > Verified Purchase Badge"
+      - "Bug Report > Reviews > Star Rating Not Updating"
+      - "User Experience > Reviews > Seller Response Flow"
+
+    customer_support:
+      - "User Experience > Support > Response Time"
+      - "Bug Report > Support > Chat Widget Not Loading"
+      - "Feature Request > Support > 24/7 Live Chat"
+      - "Policy & Trust > Support > Dispute Resolution"
+
+    promotions_and_ads:
+      - "Product > Ads > Sponsored Placement ROI"
+      - "Feature Request > Ads > Retargeting Campaigns"
+      - "Bug Report > Ads > Campaign Not Spending"
+      - "User Experience > Promotions > Coupon Application"
+
+    account_and_security:
+      - "Policy & Trust > Security > Two-Factor Authentication"
+      - "Bug Report > Account > Password Reset Failure"
+      - "Feature Request > Account > Business Account Dashboard"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# INDUSTRY TERMINOLOGY
+# ─────────────────────────────────────────────────────────────────────────────
+terminology:
+  - checkout flow
+  - cart abandonment
+  - order fulfillment
+  - return policy
+  - seller dashboard
+  - product listing
+  - sponsored placement
+  - fulfillment SLA
+  - seller rating
+  - buyer protection
+  - marketplace fees
+  - conversion rate
+  - abandoned cart
+  - inventory sync
+  - payout schedule
+  - listing optimization
+  - order management system
+  - carrier integration
+  - estimated delivery date
+  - return merchandise authorization
+  - seller performance score
+  - buy box
+  - A+ content
+  - review velocity
+  - search ranking
+  - click-through rate
+  - gross merchandise value
+  - seller central
+  - drop shipping
+  - flash sale
+  - loyalty points
+  - purchase protection
+  - escrow payment
+  - dispute resolution
+  - chargeback
+  - SKU management
+  - catalog management
+  - bulk upload
+  - cross-border shipping
+  - customs duty
+  - last-mile delivery

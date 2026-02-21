@@ -1,0 +1,4325 @@
+[
+  {
+    "id": "mirage_music_streaming_42_00000",
+    "user": {
+      "id": "user_1309_0012",
+      "name": "Bill Foster",
+      "email": "bill.foster917@gregory-anderson.com",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 30,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 4221
+    },
+    "feedback": {
+      "text": "Seriously, this is getting ridiculous. For a premium user who values **lossless audio** and a high **bitrate**, the current state of the platform is unacceptable. This persistent bug isn't just an inconvenience; it's actively sabotaging my **Release Radar** and making new discovery impossible. It's been days, and the lack of communication on a critical issue affecting so many users is infuriating.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Discovery > Recommendation Quality"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "discovery",
+      "app_version": "8.9.1",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-02-16T08:49:04.855285-05:00",
+    "scenario": "support_crisis",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.808,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=3, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['Release Radar', 'lossless audio', 'bitrate']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'detailed_technical': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'discovery', 'recommendation quality'], matched in text: ['discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Priority 'critical': 3 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'support_crisis': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00001",
+    "user": {
+      "id": "user_1309_0442",
+      "name": "Evelyn Adams",
+      "email": "evelyn.adams564@carter.com",
+      "segment": "free_casual",
+      "role": "weekend_listener",
+      "tenure_months": 4,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 1582
+    },
+    "feedback": {
+      "text": "Wow, I just started my trial and I'm blown away! I was skeptical at first, but the way your **algorithmic playlist** works is incredible for finding new tunes. I even tried setting up a shared list with friends for a party, and it was so easy to manage permissions and keep the **streaming quality** high. Definitely converting to a paid subscription after this, thank you!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Social > Collaborative Listening"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "social",
+      "app_version": "8.9.1",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-24T07:56:29.175203-05:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.645,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['algorithmic playlist', 'streaming quality']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'casual_consumer': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['feature request', 'social', 'collaborative listening'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": false,
+          "score": 0.3,
+          "detail": "Feature area 'social': direct=False, token=False"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 4 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00002",
+    "user": {
+      "id": "user_1309_0174",
+      "name": "Katie Roberts",
+      "email": "katie.roberts504@austin.net",
+      "segment": "artist_creator",
+      "role": "content_creator",
+      "tenure_months": 16,
+      "communication_style": "emotional_reactive",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 5201
+    },
+    "feedback": {
+      "text": "I am absolutely fuming! How can there be an unexpected charge on my account when I'm already dealing with a platform that's broken for days on end? As a creator, I rely on this service, and now my finances are messed up on top of being unable to even access things like my **Made For You** suggestions or even make a decent **Blend playlist**. This is utterly unacceptable and I feel completely dismissed.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Billing & Account > Subscription > Unexpected Charge",
+        "Billing & Account > Subscription > Downgrade Issues"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS",
+      "subscription_tier": "premium_student",
+      "feature_area": "billing",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-09T03:37:22.031881-08:00",
+    "scenario": "support_crisis",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.747,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['Blend playlist', 'Made For You']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'emotional_reactive': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.16666666666666666,
+          "detail": "Taxonomy terms: ['billing & account', 'subscription', 'unexpected charge', 'billing & account'], matched in text: ['unexpected charge']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Priority 'critical': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": false,
+          "score": 0.3,
+          "detail": "Feature area 'billing': direct=False, token=False"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'support_crisis': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00003",
+    "user": {
+      "id": "user_1309_0219",
+      "name": "Jacqueline Martin",
+      "email": "jacqueline.martin73@williams.com",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 41,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 5438
+    },
+    "feedback": {
+      "text": "I appreciate the existing social features, but for advanced collaborative playlist creation, it would be invaluable to have more granular controls. Specifically, an option to allow collaborators to only suggest tracks without full editing permissions would streamline my workflow significantly, especially when creating large **Blend playlists**. It would also be great to have better tools for **library sorting** within these shared lists.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Feature Request > Social > Collaborative Listening"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Android",
+      "subscription_tier": "premium_family",
+      "feature_area": "social",
+      "app_version": "8.8.4",
+      "region": "Europe",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-06T05:12:26.450876-05:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.833,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='neutral', text inferred='neutral' (neg=0, pos=1, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['collaborative playlist', 'Blend playlist', 'library sorting']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'social', 'collaborative listening'], matched in text: ['social']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'social': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 4 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00004",
+    "user": {
+      "id": "user_1309_0040",
+      "name": "Gina Gonzalez",
+      "email": "gina.gonzalez316@stewart.com",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 27,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 8513
+    },
+    "feedback": {
+      "text": "The current implementation of **podcast chapters** is really frustrating. I often listen to educational podcasts and need to jump between sections, but the functionality feels clunky and often doesn't register taps correctly. A more robust, visible chapter navigation system would greatly improve the user experience and make it easier to revisit specific points in my **listening history**.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Feature Request > Podcasts > Chapter Support"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Desktop",
+      "subscription_tier": "premium_individual",
+      "feature_area": "podcasts",
+      "app_version": "8.8.4",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-03T08:24:31.160423-08:00",
+    "scenario": "general_complaint",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.778,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['listening history', 'podcast chapters']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'podcasts', 'chapter support'], matched in text: ['podcasts']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'podcasts': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'general_complaint': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00005",
+    "user": {
+      "id": "user_1309_0349",
+      "name": "Patrick Bowman",
+      "email": "patrick.bowman69@zavala-dunn.com",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 50,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 6214
+    },
+    "feedback": {
+      "text": "I am absolutely livid. For days now, my offline sync has been completely broken across multiple devices, and it's clear from user forums that this is a widespread issue your team is doing absolutely nothing to fix. As a premium_power user for 50 months, I expect basic functionality; instead, songs are not available offline despite being downloaded, making my carefully curated Blend playlists useless on the go. Honestly, I couldn't care less about new canvas features when the fundamental ability to listen to my music is completely unreliable. My patience is beyond exhausted, and I feel utterly disregarded.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Offline Sync > Songs Not Available Offline"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "Android",
+      "subscription_tier": "free",
+      "feature_area": "offline_sync",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2025-12-22T14:12:00.105820-06:00",
+    "scenario": "support_crisis",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.758,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['offline sync', 'Blend playlist', 'canvas feature']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'detailed_technical': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'offline sync', 'songs not available offline'], matched in text: ['offline sync']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'offline sync': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'support_crisis': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00006",
+    "user": {
+      "id": "user_1309_0412",
+      "name": "Cody Jones",
+      "email": "cody.jones147@lee-williamson.com",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 33,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/Berlin",
+      "persona_seed": 3013
+    },
+    "feedback": {
+      "text": "As a premium power user and dedicated playlist curator for over two years, I'm experiencing an extremely frustrating issue with the artist tools. The stream count discrepancies are unacceptable; the numbers displayed for artists I've featured in my collaborative playlists simply do not align with external reports, often showing significant undercounts. This lack of data integrity severely impacts my ability to accurately track artist performance and makes me question the reliability of the recommendation engine when its foundational data is flawed. This needs to be resolved promptly for users like myself who rely on accurate metrics.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Artist Tools > Stream Count Discrepancy",
+        "Product > Artist Tools > Promotional Cards"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "Android",
+      "subscription_tier": "free",
+      "feature_area": "artist_tools",
+      "app_version": "8.9.1",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-01T13:12:59.203375+01:00",
+    "scenario": "general_complaint",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.683,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['collaborative playlist', 'recommendation engine']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'detailed_technical': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'artist tools', 'stream count discrepancy', 'product'], matched in text: ['artist tools', 'artist tools']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'artist tools': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'general_complaint': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00007",
+    "user": {
+      "id": "user_1309_0141",
+      "name": "Martin Miller",
+      "email": "martin.miller325@irwin.net",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 46,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 8929
+    },
+    "feedback": {
+      "text": "While the current **playlist algorithm** is good, I'd love to see more advanced AI-generated playlist options with user-defined parameters beyond just genre or mood. Imagine being able to specify desired average **bitrate** or even exclude certain production styles. This would allow for an even more refined listening experience, especially when building highly specific playlists or enhancing my **Song Radio** selections.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Product > Playlists > AI-Generated Playlists",
+        "Bug Report > Playlists > Songs Disappearing"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "premium_individual",
+      "feature_area": "playlists",
+      "app_version": "8.9.1",
+      "region": "APAC",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-17T05:06:35.651157-06:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.605,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": false,
+          "score": 0.2,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['playlist algorithm', 'Song Radio', 'bitrate']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['product', 'playlists', 'ai-generated playlists', 'bug report'], matched in text: ['product', 'playlists', 'playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'feature_request': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00008",
+    "user": {
+      "id": "user_1309_0052",
+      "name": "Matthew Lee",
+      "email": "matthew.lee9@norton.info",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 46,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 2627
+    },
+    "feedback": {
+      "text": "I've been a premium subscriber for years and genuinely appreciate the `Made For You` playlists; they're consistently excellent for discovery. However, as a dedicated playlist curator, I often find myself wanting more granular control within the Daily Mixes. It would significantly improve my workflow if there was a direct option to save or export a Daily Mix's contents as an editable playlist, perhaps even with an option to preserve `normalized volume` levels, rather than just adding individual songs. This missing feature would greatly streamline my process for building curated collections.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "User Experience > Discovery > Daily Mix",
+        "Bug Report > Discovery > Wrong Recommendations"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Desktop",
+      "subscription_tier": "free",
+      "feature_area": "discovery",
+      "app_version": "8.9.1",
+      "region": "Europe",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-02-10T10:42:08.976016-05:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.75,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='neutral' (neg=1, pos=1, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['Daily Mix', 'normalized volume', 'Made For You']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['user experience', 'discovery', 'daily mix', 'bug report'], matched in text: ['discovery', 'daily mix', 'discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 4 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00009",
+    "user": {
+      "id": "user_1309_0334",
+      "name": "Edward Jackson",
+      "email": "edward.jackson163@parks.com",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 46,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 2332
+    },
+    "feedback": {
+      "text": "I've been a loyal user for almost four years now, and your platform is indispensable for my music production workflow. The existing search functionality is robust, but I consistently find myself wishing for a more granular filtering option. Specifically, the ability to filter tracks by BPM and key signature would be a monumental improvement for curating mixes and preparing DJ sets, on par with how essential `gapless playback` is for a smooth listening experience. This capability would elevate the search experience significantly for power users like myself, saving countless hours.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Feature Request > Search > Filter by BPM / Key"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Android",
+      "subscription_tier": "free",
+      "feature_area": "search",
+      "app_version": "8.8.4",
+      "region": "APAC",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-27T04:00:04.687829-06:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.493,
+      "grade": "D",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": false,
+          "score": 0.2,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['gapless playback']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'search', 'filter by bpm / key'], matched in text: ['search']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 2 signal(s) found"
+        }
+      ],
+      "passed": false
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00010",
+    "user": {
+      "id": "user_1309_0261",
+      "name": "Ashley Smith",
+      "email": "ashley.smith668@ramirez-jackson.info",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 14,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 1033
+    },
+    "feedback": {
+      "text": "I've been a premium user for over a year and generally appreciate the playlist management features, but I frequently encounter an issue where songs disappear from my curated playlists without explanation. It's incredibly frustrating to spend time building a perfect mix only for tracks to vanish, and checking my listening history doesn't always provide clarity on what was removed. A feature that logs or alerts users when a track is removed from a playlist, perhaps with a reason, would significantly improve the reliability of the playlists and my overall experience.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Bug Report > Playlists > Songs Disappearing",
+        "Feature Request > Playlists > Smart Reordering"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "CarPlay",
+      "subscription_tier": "premium_family",
+      "feature_area": "playlists",
+      "app_version": "8.9.1",
+      "region": "North America",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-02-07T13:26:33.115377-08:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.728,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='neutral', text inferred='neutral' (neg=1, pos=1, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['listening history', 'curated playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'detailed_technical': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'playlists', 'songs disappearing', 'feature request'], matched in text: ['playlists', 'playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00011",
+    "user": {
+      "id": "user_1309_0074",
+      "name": "Cory Fletcher",
+      "email": "cory.fletcher314@romero.info",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 54,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 7895
+    },
+    "feedback": {
+      "text": "Feature request: the offline sync module needs gapless playback support. Currently there's no API endpoint for this and we're having to build workarounds. A native integration would significantly improve our pipeline throughput.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Bug Report > Offline Sync > Downloads Not Working",
+        "User Experience > Offline Sync > Storage Management"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Web",
+      "subscription_tier": "premium_individual",
+      "feature_area": "offline_sync",
+      "app_version": "8.9.1",
+      "region": "North America",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-25T01:56:29.060623-08:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.683,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='neutral' (neg=0, pos=0, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['gapless playback', 'offline sync']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 7 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'offline sync', 'downloads not working', 'user experience'], matched in text: ['offline sync', 'offline sync']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'offline sync': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 5 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00012",
+    "user": {
+      "id": "user_1309_0449",
+      "name": "Cynthia Lindsey",
+      "email": "cynthia.lindsey267@owen.net",
+      "segment": "artist_creator",
+      "role": "independent_artist",
+      "tenure_months": 24,
+      "communication_style": "emotional_reactive",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 5172
+    },
+    "feedback": {
+      "text": "Oh my goodness, I just had to write in and say how much I adore the podcast playback controls! As an independent artist, I listen to so many production and marketing podcasts, and the granular speed controls and quick skip buttons are an absolute lifesaver. Being able to easily speed through intros or jump back to catch a key detail makes my research so much more efficient, and sometimes I even use the 'Social Queue' to share specific podcast moments with my collaborators. Thank you for making my learning process so smooth!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Product > Podcasts > Playback Controls"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "podcasts",
+      "app_version": "8.9.2",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-06T06:33:30.920165-05:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.665,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['Social Queue']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'emotional_reactive': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Taxonomy terms: ['product', 'podcasts', 'playback controls'], matched in text: ['product', 'podcasts', 'playback controls']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'podcasts': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'positive_feedback': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00013",
+    "user": {
+      "id": "user_1309_0484",
+      "name": "Alyssa Phillips",
+      "email": "alyssa.phillips693@baker-moore.com",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 52,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/London",
+      "persona_seed": 9564
+    },
+    "feedback": {
+      "text": "I am beyond frustrated with the persistent issues plaguing Spatial Audio playback for the past week, and it seems I'm not alone, based on forum discussions. As a long-time premium subscriber who values high-fidelity audio, this recurring bug where Spatial Audio cuts out or glitches during tracks is completely unacceptable. It utterly ruins the immersive experience, and despite checking my listening history, it's not isolated to specific tracks, it's a platform-wide instability. When will this critical audio quality issue be addressed?",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Feature Request > Audio Quality > Spatial Audio",
+        "Bug Report > Audio Quality > Crackling & Artifacts"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "iOS",
+      "subscription_tier": "premium_individual",
+      "feature_area": "audio_quality",
+      "app_version": "8.8.3",
+      "region": "LATAM",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2025-12-08T10:14:51.578274+00:00",
+    "scenario": "support_crisis",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.65,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=3, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['listening history']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'detailed_technical': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['feature request', 'audio quality', 'spatial audio', 'bug report'], matched in text: ['audio quality', 'spatial audio', 'audio quality']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Priority 'critical': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'audio quality': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'support_crisis': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00014",
+    "user": {
+      "id": "user_1309_0231",
+      "name": "Vincent Smith",
+      "email": "vincent.smith711@fitzgerald.com",
+      "segment": "free_casual",
+      "role": "weekend_listener",
+      "tenure_months": 8,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Asia/Tokyo",
+      "persona_seed": 7124
+    },
+    "feedback": {
+      "text": "I just wanted to say how much I love finding new music on here, especially the way you mix different styles! I'm just a casual listener on the weekends, and I've been so impressed with how many awesome cross-genre blends I discover without even trying. It's really cool when an 'editorial playlist' pops up with something totally unexpected but still perfect for my mood. Keep up the great work with the discovery features!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Discovery > Cross-Genre Blending"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "discovery",
+      "app_version": "8.9.1",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-26T21:28:07.244906+09:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.773,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=5, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['editorial playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'discovery', 'cross-genre blending'], matched in text: ['discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 3 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 5 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00015",
+    "user": {
+      "id": "user_1309_0117",
+      "name": "Bradley Aguirre",
+      "email": "bradley.aguirre280@carlson.com",
+      "segment": "artist_creator",
+      "role": "content_creator",
+      "tenure_months": 31,
+      "communication_style": "emotional_reactive",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 9573
+    },
+    "feedback": {
+      "text": "I'm absolutely fed up with the broken state of the genre-based radio stations lately; it's been days now, and it's impossible to get decent recommendations! As a content creator, I rely on these stations for inspiration and finding new sounds, but all I'm getting is repetitive or completely off-topic tracks. It's infuriating when my 'listening history' clearly indicates my preferences, yet the radio stations ignore them entirely. This widespread bug is severely impacting my workflow and creativity, and I feel completely unheard about this critical issue.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Feature Request > Radio > Genre-Based Stations"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "Desktop",
+      "subscription_tier": "premium_family",
+      "feature_area": "radio",
+      "app_version": "8.9.2",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-07T17:55:29.579656-06:00",
+    "scenario": "support_crisis",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.783,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['listening history']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'emotional_reactive': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'radio', 'genre-based stations'], matched in text: ['radio']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Priority 'critical': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'radio': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'support_crisis': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00016",
+    "user": {
+      "id": "user_1309_0292",
+      "name": "Eric Thompson",
+      "email": "eric.thompson62@christensen-washington.com",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 35,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 7837
+    },
+    "feedback": {
+      "text": "I absolutely have to give a 5-star rating for the incredible offline sync feature! As someone who travels frequently, having my high-fidelity tracks readily available without an internet connection is a game-changer. The **bitrate** for offline downloads maintains excellent **streaming quality**, ensuring my **Daily Mix** sounds just as good as when I'm online. This feature truly sets you apart from competitors.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Offline Sync > Storage Management",
+        "Bug Report > Offline Sync > Songs Not Available Offline"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "Android",
+      "subscription_tier": "premium_individual",
+      "feature_area": "offline_sync",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-30T16:42:50.625234-05:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.923,
+      "grade": "A",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Matched 4 terms from pool of 40: ['Daily Mix', 'offline sync', 'streaming quality', 'bitrate']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'offline sync', 'storage management', 'bug report'], matched in text: ['offline sync', 'offline sync']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'offline sync': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00017",
+    "user": {
+      "id": "user_1309_0426",
+      "name": "Ronald Warner",
+      "email": "ronald.warner609@hale.com",
+      "segment": "premium_power",
+      "role": "power_listener",
+      "tenure_months": 53,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 4928
+    },
+    "feedback": {
+      "text": "Would love to see lossless audio configuration exposed in the discovery settings. Right now we're using a manual workaround but it introduces latency. A proper implementation would be much cleaner.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Product > Discovery > Diversity of Suggestions"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Android",
+      "subscription_tier": "premium_student",
+      "feature_area": "discovery",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-12T13:46:31.522898-05:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.613,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=3 expects 'neutral', declared='neutral', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['lossless audio']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'discovery', 'diversity of suggestions'], matched in text: ['discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00018",
+    "user": {
+      "id": "user_1309_0389",
+      "name": "Tina Lewis",
+      "email": "tina.lewis430@gutierrez.com",
+      "segment": "free_casual",
+      "role": "weekend_listener",
+      "tenure_months": 12,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 3543
+    },
+    "feedback": {
+      "text": "Wow, I just started my trial and I'm seriously impressed! I'm a casual weekend listener, and I've been blown away by how good the personalized playlists are. The 'Discover Weekly' is like an **enhanced playlist** specifically made for me. I'm definitely considering sticking with this service after the trial ends, it's making my commutes so much better!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Playlists > Songs Disappearing"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Android",
+      "subscription_tier": "free",
+      "feature_area": "playlists",
+      "app_version": "8.8.3",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-25T23:45:48.236436-08:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.748,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['Discover Weekly', 'enhanced playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'casual_consumer': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'playlists', 'songs disappearing'], matched in text: ['playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 5 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00019",
+    "user": {
+      "id": "user_1309_0428",
+      "name": "Carol Steele",
+      "email": "carol.steele64@pope-taylor.com",
+      "segment": "artist_creator",
+      "role": "content_creator",
+      "tenure_months": 11,
+      "communication_style": "emotional_reactive",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 3024
+    },
+    "feedback": {
+      "text": "I'm absolutely thrilled with search! The Daily Mix experience is just wonderful and makes me so happy every time I use it. Thank you so much!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Search > Inaccurate Results",
+        "Bug Report > Search > Missing Artists"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "CarPlay",
+      "subscription_tier": "premium_student",
+      "feature_area": "search",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-13T10:44:53.975466-08:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.773,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=3, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['Daily Mix']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'emotional_reactive': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'search', 'inaccurate results', 'bug report'], matched in text: ['search', 'search']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00020",
+    "user": {
+      "id": "user_1309_0223",
+      "name": "Jade Cooper",
+      "email": "jade.cooper874@chen-johnson.com",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 34,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Denver",
+      "persona_seed": 5665
+    },
+    "feedback": {
+      "text": "As an SMB owner who's been a premium power user for nearly three years, I'm genuinely disappointed with the current state of your `AI-generated playlists`. The `recommendation engine` feels like it's completely lost its touch; the `playlist algorithm` now frequently includes irrelevant tracks, making what was once an `enhanced playlist` experience largely unusable for our business needs. This consistent failure to provide reliable, high-quality music curation is a significant factor in our decision to evaluate competitor services.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Playlists > AI-Generated Playlists",
+        "Bug Report > Playlists > Songs Disappearing"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Desktop",
+      "subscription_tier": "premium_individual",
+      "feature_area": "playlists",
+      "app_version": "8.9.1",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-03T06:29:54.758429-07:00",
+    "scenario": "churning_smb",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.7,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['playlist algorithm', 'recommendation engine', 'enhanced playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'detailed_technical': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['product', 'playlists', 'ai-generated playlists', 'bug report'], matched in text: ['playlists', 'ai-generated playlists', 'playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'high': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00021",
+    "user": {
+      "id": "user_1309_0032",
+      "name": "Linda Joyce",
+      "email": "linda.joyce994@daniel.info",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 47,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 9709
+    },
+    "feedback": {
+      "text": "My team and I are genuinely disappointed with the recent issues affecting collaborative playlists, and it's making us consider other platforms. We regularly use shared playlists for our office ambiance, but the unreliability of **offline sync** for these shared lists is a constant headache. We often encounter missing tracks or incorrect **bitrate** versions when trying to play them on different devices. This inconsistency is impacting our daily operations.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Playlists > Collaborative Playlists"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Web",
+      "subscription_tier": "free",
+      "feature_area": "playlists",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-13T10:22:55.895465-05:00",
+    "scenario": "churning_smb",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.742,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=2, pos=0, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['collaborative playlist', 'offline sync', 'bitrate']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'detailed_technical': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['product', 'playlists', 'collaborative playlists'], matched in text: ['playlists', 'collaborative playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00022",
+    "user": {
+      "id": "user_1309_0041",
+      "name": "Danielle Young",
+      "email": "danielle.young578@church.biz",
+      "segment": "premium_power",
+      "role": "power_listener",
+      "tenure_months": 28,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 7311
+    },
+    "feedback": {
+      "text": "I've been a power listener for a while now, and I wanted to give a shout-out to the search functionality. It's incredibly robust, always finding obscure artists or specific album versions I'm looking for, which ties into the excellent **discovery engine**. I especially love how it helps me unearth new music that then gets added to my **curated playlist**. Keep up the great work!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Search > Missing Artists"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "search",
+      "app_version": "8.9.2",
+      "region": "LATAM",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-01T14:47:56.596212-08:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.688,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=3, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['discovery engine', 'curated playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'detailed_technical': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'search', 'missing artists'], matched in text: ['search']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.3,
+          "detail": "Priority 'low': 3 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00023",
+    "user": {
+      "id": "user_1309_0393",
+      "name": "Keith Stout",
+      "email": "keith.stout7@sanchez-robertson.com",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 26,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 3093
+    },
+    "feedback": {
+      "text": "This is unacceptable. As a professional playlist curator for our enterprise, the constant degradation of your playlist features is causing significant business impact. The **playlist algorithm** for AI-generated lists is completely broken, frequently adding irrelevant tracks and ruining carefully planned listening experiences. Furthermore, the supposed 'smart shuffle' is anything but, often playing the same few songs in a loop, severely impacting the perceived **streaming quality** of our curated content for clients. We need an immediate resolution to these recurring issues.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Playlists > AI-Generated Playlists",
+        "User Experience > Playlists > Management & Sorting"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "Android",
+      "subscription_tier": "free",
+      "feature_area": "playlists",
+      "app_version": "8.9.1",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2025-12-29T02:54:52.293552-06:00",
+    "scenario": "angry_enterprise",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.655,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['playlist algorithm', 'streaming quality', 'smart shuffle']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'detailed_technical': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['product', 'playlists', 'ai-generated playlists', 'user experience'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'critical': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": false,
+          "score": 0.3,
+          "detail": "Feature area 'playlists': direct=False, token=False"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'angry_enterprise': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00024",
+    "user": {
+      "id": "user_1309_0441",
+      "name": "Brittany Barnes",
+      "email": "brittany.barnes251@yoder-fleming.org",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 19,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 2187
+    },
+    "feedback": {
+      "text": "Feature request: the podcasts module needs curated playlist support. Currently there's no API endpoint for this and we're having to build workarounds. A native integration would significantly improve our pipeline throughput.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Feature Request > Podcasts > Chapter Support"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "premium_individual",
+      "feature_area": "podcasts",
+      "app_version": "8.9.2",
+      "region": "Europe",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-18T14:59:21.387019-08:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.667,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='neutral' (neg=0, pos=0, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['curated playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 7 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['feature request', 'podcasts', 'chapter support'], matched in text: ['feature request', 'podcasts']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'podcasts': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 5 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00025",
+    "user": {
+      "id": "user_1309_0450",
+      "name": "Kevin Fritz",
+      "email": "kevin.fritz737@stevens.com",
+      "segment": "family_plan",
+      "role": "family_account_manager",
+      "tenure_months": 71,
+      "communication_style": "concise_business",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Denver",
+      "persona_seed": 542
+    },
+    "feedback": {
+      "text": "Just wanted to share how essential the offline sync feature is for our family plan. With multiple users and devices, reliable downloads are crucial for travel and commutes, maintaining consistent streaming quality even without internet. It ensures everyone always has their content, and we especially appreciate the seamless experience provided by the excellent gapless playback.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Offline Sync > Downloads Not Working",
+        "User Experience > Offline Sync > Storage Management"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "offline_sync",
+      "app_version": "8.9.1",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-02T13:29:52.050047-07:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.723,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['gapless playback', 'offline sync', 'streaming quality']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'concise_business': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'offline sync', 'downloads not working', 'user experience'], matched in text: ['offline sync', 'offline sync']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'offline sync': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00026",
+    "user": {
+      "id": "user_1309_0099",
+      "name": "Juan Alvarez",
+      "email": "juan.alvarez298@smith-ruiz.org",
+      "segment": "free_casual",
+      "role": "casual_listener",
+      "tenure_months": 8,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 2353
+    },
+    "feedback": {
+      "text": "OMG, I just signed up for the trial and I'm blown away by how good the discovery features are! I usually struggle to find new music, but your recommendations based on my listening history are spot on. I\u2019ve found so many new artists thanks to the daily mixes and awesome editorial playlists. Seriously, this service is a game-changer for my music habits!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Product > Discovery > New Music Discovery",
+        "Product > Discovery > Recommendation Quality"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "discovery",
+      "app_version": "8.9.2",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-02T03:15:37.166517-08:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.873,
+      "grade": "A",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['listening history', 'Daily Mix', 'editorial playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'discovery', 'new music discovery', 'product'], matched in text: ['discovery', 'discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00027",
+    "user": {
+      "id": "user_1309_0246",
+      "name": "Matthew Smith",
+      "email": "matthew.smith753@gamble.info",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 16,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 7146
+    },
+    "feedback": {
+      "text": "This recurring issue with the Daily Mix algorithm is simply unacceptable and severely impacting my primary use case as a premium subscriber. For weeks now, the recommendations have been completely off, frequently suggesting tracks already in my library or drastically mismatched genres, making the entire discovery feature useless. I expect the precision of your recommendation engine to be on par with the quality of your lossless audio streaming, not consistently delivering irrelevant Song Radio results. This needs immediate resolution; my patience is exhausted.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Discovery > Daily Mix",
+        "Product > Discovery > Recommendation Quality"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "discovery",
+      "app_version": "8.8.3",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-02-16T06:10:52.971968-08:00",
+    "scenario": "angry_enterprise",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.8,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Matched 4 terms from pool of 40: ['recommendation engine', 'Daily Mix', 'Song Radio', 'lossless audio']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'detailed_technical': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['user experience', 'discovery', 'daily mix', 'product'], matched in text: ['discovery', 'daily mix', 'discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Priority 'critical': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'angry_enterprise': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00028",
+    "user": {
+      "id": "user_1309_0130",
+      "name": "Claudia Dixon",
+      "email": "claudia.dixon181@foster.biz",
+      "segment": "free_casual",
+      "role": "playlist_follower",
+      "tenure_months": 7,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 4720
+    },
+    "feedback": {
+      "text": "Wow, I\u2019m just trying out the app and I seriously can't believe how many amazing podcasts I've found! I used to just listen to music, but the podcast section is so easy to navigate, and your recommendation engine keeps showing me perfect new shows. It\u2019s almost as good as getting my new music through Release Radar. I'm completely hooked!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Podcasts > Chapter Support"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "iOS",
+      "subscription_tier": "premium_individual",
+      "feature_area": "podcasts",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-25T08:25:59.715805-05:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.823,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=1, pos=3, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['recommendation engine', 'Release Radar']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'podcasts', 'chapter support'], matched in text: ['podcasts']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'podcasts': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 4 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00029",
+    "user": {
+      "id": "user_1309_0209",
+      "name": "Melissa Mathews",
+      "email": "melissa.mathews350@gay-baker.org",
+      "segment": "free_casual",
+      "role": "playlist_follower",
+      "tenure_months": 10,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 3249
+    },
+    "feedback": {
+      "text": "Just wanted to say I'm really impressed with the search function in this app! I can always find exactly what I'm looking for, even obscure tracks or artists, which wasn't always the case with other services. It feels like the discovery engine really helps the search pull up relevant results fast. Super helpful for when I know what I want to hear!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Search > Inaccurate Results"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "premium_individual",
+      "feature_area": "search",
+      "app_version": "8.8.3",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-09T10:28:17.262007-05:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.773,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=1, pos=3, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['discovery engine']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'search', 'inaccurate results'], matched in text: ['search']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 4 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00030",
+    "user": {
+      "id": "user_1309_0012",
+      "name": "Bill Foster",
+      "email": "bill.foster917@gregory-anderson.com",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 30,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 4221
+    },
+    "feedback": {
+      "text": "The artist tools implementation is excellent \u2014 lossless audio performance is well-optimized and the API is clean and well-documented. Impressed with the engineering quality.",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Artist Tools > Analytics Dashboard",
+        "Product > Artist Tools > Promotional Cards"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Web",
+      "subscription_tier": "free",
+      "feature_area": "artist_tools",
+      "app_version": "8.8.4",
+      "region": "APAC",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-29T12:37:55.102072-05:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.773,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['lossless audio']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'artist tools', 'analytics dashboard', 'product'], matched in text: ['artist tools', 'artist tools']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'artist tools': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00031",
+    "user": {
+      "id": "user_1309_0038",
+      "name": "Henry Young",
+      "email": "henry.young264@salazar-morrison.info",
+      "segment": "free_casual",
+      "role": "playlist_follower",
+      "tenure_months": 4,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/London",
+      "persona_seed": 7468
+    },
+    "feedback": {
+      "text": "Just started my trial and I'm really loving the podcast section! I'm finding so many cool new shows I never would've known about. The episode recommendations are surprisingly good; it's almost like a Song Radio for podcasts, always suggesting something I'm interested in. Big thumbs up for making it easy to discover new audio!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Product > Podcasts > Episode Recommendations"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "premium_family",
+      "feature_area": "podcasts",
+      "app_version": "8.9.2",
+      "region": "APAC",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-02T12:52:02.029900+00:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.687,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='mixed' (neg=1, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['Song Radio']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['product', 'podcasts', 'episode recommendations'], matched in text: ['podcasts', 'episode recommendations']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'podcasts': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00032",
+    "user": {
+      "id": "user_1309_0204",
+      "name": "Billy Phillips",
+      "email": "billy.phillips181@herrera-jenkins.biz",
+      "segment": "artist_creator",
+      "role": "content_creator",
+      "tenure_months": 28,
+      "communication_style": "emotional_reactive",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 4402
+    },
+    "feedback": {
+      "text": "I'm at my wit's end! For days now, the **offline sync** for my curated playlists has been completely broken, and I know I'm not the only one. How am I supposed to discover new music or even play my existing tracks when nothing loads correctly, especially when I need **gapless playback** for my live mixes? This is impacting my creative flow directly, and it feels like no one is listening to us creators. Fix this critical discovery issue already!",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Discovery > New Music Discovery"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "iOS",
+      "subscription_tier": "free",
+      "feature_area": "discovery",
+      "app_version": "8.9.2",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-02-09T12:52:09.277347-08:00",
+    "scenario": "support_crisis",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.783,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['gapless playback', 'offline sync', 'curated playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'emotional_reactive': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'discovery', 'new music discovery'], matched in text: ['discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Priority 'critical': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'support_crisis': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00033",
+    "user": {
+      "id": "user_1309_0231",
+      "name": "Vincent Smith",
+      "email": "vincent.smith711@fitzgerald.com",
+      "segment": "free_casual",
+      "role": "weekend_listener",
+      "tenure_months": 8,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Asia/Tokyo",
+      "persona_seed": 7124
+    },
+    "feedback": {
+      "text": "Wow, I'm just on the trial and I'm already hooked! I took a long drive this weekend and the sound quality, especially with **crossfade** enabled, was just fantastic in **car mode**. I never realized how much better my music could sound. Definitely upgrading to premium after this, you guys made my weekend!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Audio Quality > Crackling & Artifacts",
+        "Performance > Audio Quality > Buffering Issues"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "premium_individual",
+      "feature_area": "audio_quality",
+      "app_version": "8.9.2",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-05T18:11:34.294852+09:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.64,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='mixed' (neg=1, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['crossfade', 'car mode']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['bug report', 'audio quality', 'crackling & artifacts', 'performance'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Feature area 'audio quality': direct=False, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00034",
+    "user": {
+      "id": "user_1309_0254",
+      "name": "Elizabeth Wilkerson",
+      "email": "elizabeth.wilkerson517@johnson.com",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 32,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 1902
+    },
+    "feedback": {
+      "text": "This is absolutely unacceptable. For the third time this month, we've experienced severe audio buffering issues during our client-facing **group session** presentations, causing significant disruption and embarrassment. The constant interruptions due to poor streaming quality are directly impacting our professional credibility and operational efficiency. We pay for a premium enterprise service, and this critical failure in basic audio delivery is simply not sustainable. We need an immediate, permanent resolution; otherwise, we will be forced to re-evaluate our long-standing partnership.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Performance > Audio Quality > Buffering Issues",
+        "Product > Audio Quality > Lossless Audio"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "Android",
+      "subscription_tier": "premium_family",
+      "feature_area": "audio_quality",
+      "app_version": "8.8.3",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-28T01:58:48.001707-08:00",
+    "scenario": "angry_enterprise",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.762,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['streaming quality', 'group session']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.16666666666666666,
+          "detail": "Taxonomy terms: ['performance', 'audio quality', 'buffering issues', 'product'], matched in text: ['buffering issues']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Priority 'critical': 4 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Feature area 'audio quality': direct=False, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'angry_enterprise': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00035",
+    "user": {
+      "id": "user_1309_0471",
+      "name": "Luke Lucas",
+      "email": "luke.lucas186@edwards-hudson.com",
+      "segment": "artist_creator",
+      "role": "content_creator",
+      "tenure_months": 3,
+      "communication_style": "emotional_reactive",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Denver",
+      "persona_seed": 57
+    },
+    "feedback": {
+      "text": "I'm absolutely thrilled with discovery! The curated playlist experience is just wonderful and makes me so happy every time I use it. Thank you so much!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Discovery > Wrong Recommendations",
+        "Product > Discovery > New Music Discovery"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "Android",
+      "subscription_tier": "premium_individual",
+      "feature_area": "discovery",
+      "app_version": "8.8.3",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-25T08:15:21.922294-07:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.773,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=3, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['curated playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'emotional_reactive': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'discovery', 'wrong recommendations', 'product'], matched in text: ['discovery', 'discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00036",
+    "user": {
+      "id": "user_1309_0095",
+      "name": "Alan Wade",
+      "email": "alan.wade160@murphy.com",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 8,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 3280
+    },
+    "feedback": {
+      "text": "Feature request: the audio quality module needs streaming quality support. Currently there's no API endpoint for this and we're having to build workarounds. A native integration would significantly improve our pipeline throughput.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Feature Request > Audio Quality > Spatial Audio"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Android",
+      "subscription_tier": "premium_individual",
+      "feature_area": "audio_quality",
+      "app_version": "8.9.2",
+      "region": "Europe",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-14T21:34:24.777277-06:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.667,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='neutral' (neg=0, pos=0, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['streaming quality']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 8 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['feature request', 'audio quality', 'spatial audio'], matched in text: ['feature request', 'audio quality']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'audio quality': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 5 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00037",
+    "user": {
+      "id": "user_1309_0251",
+      "name": "Melissa Estrada",
+      "email": "melissa.estrada998@perez-cline.com",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 40,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 3745
+    },
+    "feedback": {
+      "text": "After monitoring podcasts performance for 40 months, the degradation is undeniable. The podcast chapters integration has an error rate that's completely unacceptable for production use. We're migrating to an alternative.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Podcasts > Episode Recommendations"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Android",
+      "subscription_tier": "free",
+      "feature_area": "podcasts",
+      "app_version": "8.9.1",
+      "region": "Europe",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-13T11:19:38.171784-05:00",
+    "scenario": "churning_smb",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.717,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['podcast chapters']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['product', 'podcasts', 'episode recommendations'], matched in text: ['product', 'podcasts']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'podcasts': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00038",
+    "user": {
+      "id": "user_1309_0394",
+      "name": "Rebecca Perez",
+      "email": "rebecca.perez735@smith.org",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 50,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 5438
+    },
+    "feedback": {
+      "text": "I am a long-time subscriber, and frankly, the lack of commitment to true lossless audio is infuriating and unacceptable for a premium service. Despite multiple promises, the audio quality still isn't matching competitors, which is a non-negotiable for serious music enthusiasts like myself and my customers. We rely on pristine sound for our listening rooms, and the poor fidelity makes all our meticulously crafted **mood-based playlists** sound inferior. This continued deficiency is why we are actively transitioning our business to another platform; your audio quality simply isn't cutting it anymore.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Product > Audio Quality > Lossless Audio"
+      ]
+    },
+    "metadata": {
+      "csat_score": 1,
+      "platform": "iOS",
+      "subscription_tier": "premium_family",
+      "feature_area": "audio_quality",
+      "app_version": "8.9.1",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-06T03:04:15.482588-08:00",
+    "scenario": "churning_smb",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.617,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=1 expects 'negative', declared='negative', text inferred='negative' (neg=3, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['lossless audio', 'mood-based playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'detailed_technical': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.6666666666666666,
+          "detail": "Taxonomy terms: ['product', 'audio quality', 'lossless audio'], matched in text: ['audio quality', 'lossless audio']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'audio quality': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00039",
+    "user": {
+      "id": "user_1309_0272",
+      "name": "Troy Macdonald",
+      "email": "troy.macdonald414@cooper.net",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 16,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 5996
+    },
+    "feedback": {
+      "text": "This ongoing issue with **collaborative playlist** synchronization is causing significant operational headaches for our team. When multiple users are attempting to curate and update our shared playlists, the changes are not consistently syncing, leading to lost edits and duplicate entries. This impacts our internal workflow and external client-facing presentations where we showcase these playlists. We need this core feature to be robust and reliable; this recurring instability is severely undermining our trust in the platform's ability to support enterprise-level collaboration.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "Bug Report > Playlists > Sync Issues",
+        "Product > Playlists > AI-Generated Playlists"
+      ]
+    },
+    "metadata": {
+      "csat_score": 2,
+      "platform": "Desktop",
+      "subscription_tier": "free",
+      "feature_area": "playlists",
+      "app_version": "8.9.1",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "critical"
+    },
+    "timestamp": "2026-01-06T16:36:05.970525-05:00",
+    "scenario": "angry_enterprise",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.658,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=2 expects 'negative', declared='negative', text inferred='negative' (neg=1, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['collaborative playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'playlists', 'sync issues', 'product'], matched in text: ['playlists', 'playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'critical': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'angry_enterprise': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00040",
+    "user": {
+      "id": "user_1309_0006",
+      "name": "Christopher Turner",
+      "email": "christopher.turner61@rodriguez.com",
+      "segment": "free_casual",
+      "role": "casual_listener",
+      "tenure_months": 12,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 7379
+    },
+    "feedback": {
+      "text": "OMG, I just realized I can download my `Discover Weekly` playlist and listen to it without internet! This `playlist algorithm` is seriously amazing for finding new stuff, and now I can take my music everywhere. The `gapless playback` is super smooth too, no weird pauses between tracks. This trial has completely won me over!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "User Experience > Offline Sync > Storage Management"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Web",
+      "subscription_tier": "free",
+      "feature_area": "offline_sync",
+      "app_version": "8.9.1",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-24T03:48:37.825922-06:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.71,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['playlist algorithm', 'gapless playback', 'Discover Weekly']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Taxonomy terms: ['user experience', 'offline sync', 'storage management'], matched in text: []"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.3,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": false,
+          "score": 0.3,
+          "detail": "Feature area 'offline sync': direct=False, token=False"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00041",
+    "user": {
+      "id": "user_1309_0395",
+      "name": "Yvette Gallegos",
+      "email": "yvette.gallegos412@austin-scott.org",
+      "segment": "free_casual",
+      "role": "playlist_follower",
+      "tenure_months": 9,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/London",
+      "persona_seed": 2672
+    },
+    "feedback": {
+      "text": "Wow, just tried the radio feature for the first time and I'm blown away! The recommendations are spot-on, it feels like it knows exactly what I want to hear next. The `streaming quality` is fantastic, and I even noticed the `normalized volume` keeps everything sounding consistent. Absolutely loving this trial so far, 5 stars!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Product > Radio > Song Radio Accuracy",
+        "User Experience > Radio > Too Much Repetition"
+      ]
+    },
+    "metadata": {
+      "csat_score": 5,
+      "platform": "SmartSpeaker",
+      "subscription_tier": "premium_individual",
+      "feature_area": "radio",
+      "app_version": "8.8.4",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-11-30T21:06:56.686504+00:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.628,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=5 expects 'positive', declared='positive', text inferred='neutral' (neg=0, pos=1, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['normalized volume', 'streaming quality']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'casual_consumer': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['product', 'radio', 'song radio accuracy', 'user experience'], matched in text: ['radio', 'radio']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'radio': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00042",
+    "user": {
+      "id": "user_1309_0441",
+      "name": "Brittany Barnes",
+      "email": "brittany.barnes251@yoder-fleming.org",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 19,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 2187
+    },
+    "feedback": {
+      "text": "Overall, StreamFlow is solid, especially for keeping up with new releases like my `Release Radar` and `Artist Radio` picks. However, I'm finding the offline sync download speeds to be consistently slow. For an audiophile who frequently needs to access extensive `curated playlist` libraries on the go, this bottleneck significantly impacts my workflow. An improvement here would be greatly appreciated.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Performance > Offline Sync > Slow Download Speed"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Web",
+      "subscription_tier": "free",
+      "feature_area": "offline_sync",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-02-05T05:13:52.798205-08:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.618,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": false,
+          "score": 0.2,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='mixed' (neg=0, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Matched 4 terms from pool of 40: ['Release Radar', 'Artist Radio', 'offline sync', 'curated playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['performance', 'offline sync', 'slow download speed'], matched in text: ['offline sync']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'offline sync': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Scenario 'feature_request': 1 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00043",
+    "user": {
+      "id": "user_1309_0299",
+      "name": "Barbara Bailey",
+      "email": "barbara.bailey269@le-hansen.org",
+      "segment": "free_casual",
+      "role": "playlist_follower",
+      "tenure_months": 5,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 3011
+    },
+    "feedback": {
+      "text": "I'm really impressed with how well StreamFlow's discovery features work! I've found so much new music just by letting it play, especially through the `enhanced playlist` suggestions. Being able to then use `offline sync` to take these new discoveries with me on my commute is a game-changer. Definitely happy with this service!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Bug Report > Discovery > Wrong Recommendations"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Desktop",
+      "subscription_tier": "free",
+      "feature_area": "discovery",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-19T04:19:59.385687-05:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.823,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=2, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['offline sync', 'enhanced playlist']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'casual_consumer': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'discovery', 'wrong recommendations'], matched in text: ['discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00044",
+    "user": {
+      "id": "user_1309_0324",
+      "name": "Kevin Cruz",
+      "email": "kevin.cruz841@mckinney.org",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 13,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 9207
+    },
+    "feedback": {
+      "text": "Would love to see discovery engine configuration exposed in the playlists settings. Right now we're using a manual workaround but it introduces latency. A proper implementation would be much cleaner.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Bug Report > Playlists > Sync Issues",
+        "Product > Playlists > Collaborative Playlists"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "Android",
+      "subscription_tier": "free",
+      "feature_area": "playlists",
+      "app_version": "8.8.3",
+      "region": "Europe",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2025-12-17T02:13:56.426959-06:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.613,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=3 expects 'neutral', declared='neutral', text inferred='positive' (neg=0, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['discovery engine']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 3 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'playlists', 'sync issues', 'product'], matched in text: ['playlists', 'playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00045",
+    "user": {
+      "id": "user_1309_0152",
+      "name": "Angela Jensen",
+      "email": "angela.jensen577@gutierrez.com",
+      "segment": "premium_power",
+      "role": "audiophile",
+      "tenure_months": 31,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 1910
+    },
+    "feedback": {
+      "text": "I've been a premium user for a while now, and I just wanted to say how much I appreciate the playlist features. The `recommendation engine` consistently creates excellent AI-generated playlists that hit just right. The `normalized volume` feature is also fantastic; it truly makes for a more enjoyable and consistent listening experience. Great work all around!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Product > Playlists > AI-Generated Playlists",
+        "User Experience > Playlists > Management & Sorting"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Desktop",
+      "subscription_tier": "premium_student",
+      "feature_area": "playlists",
+      "app_version": "8.9.1",
+      "region": "Europe",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2026-01-05T17:22:06.052340-05:00",
+    "scenario": "positive_feedback",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.63,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='positive' (neg=0, pos=3, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['recommendation engine', 'normalized volume']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Style 'detailed_technical': 0 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Taxonomy terms: ['product', 'playlists', 'ai-generated playlists', 'user experience'], matched in text: ['playlists', 'ai-generated playlists', 'playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.3,
+          "detail": "Priority 'low': 3 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'positive_feedback': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00046",
+    "user": {
+      "id": "user_1309_0018",
+      "name": "Shawna Kidd",
+      "email": "shawna.kidd425@wilson.com",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 42,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/New_York",
+      "persona_seed": 7611
+    },
+    "feedback": {
+      "text": "Feature request: the playlists module needs lossless audio support. Currently there's no API endpoint for this and we're having to build workarounds. A native integration would significantly improve our pipeline throughput.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Bug Report > Playlists > Sync Issues"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "iOS",
+      "subscription_tier": "premium_individual",
+      "feature_area": "playlists",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2025-11-24T07:55:45.502434-05:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.753,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='neutral', text inferred='neutral' (neg=0, pos=0, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['lossless audio']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 7 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['bug report', 'playlists', 'sync issues'], matched in text: ['playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.7,
+          "detail": "Priority 'medium': 2 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 5 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00047",
+    "user": {
+      "id": "user_1309_0394",
+      "name": "Rebecca Perez",
+      "email": "rebecca.perez735@smith.org",
+      "segment": "premium_power",
+      "role": "music_enthusiast",
+      "tenure_months": 50,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Los_Angeles",
+      "persona_seed": 5438
+    },
+    "feedback": {
+      "text": "StreamFlow is excellent for managing my `listening history` and general `library sorting`. However, as a music enthusiast who often creates DJ sets, I urgently need more advanced search filters. The ability to filter tracks by BPM or key would revolutionize my workflow and help me build `mood-based playlist` selections much more efficiently than current methods allow. Please consider adding this capability.",
+      "sentiment": "neutral",
+      "taxonomy": [
+        "Feature Request > Search > Filter by BPM / Key"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "iOS",
+      "subscription_tier": "premium_individual",
+      "feature_area": "search",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "neutral",
+      "priority": "medium"
+    },
+    "timestamp": "2026-01-20T06:26:43.407850-08:00",
+    "scenario": "feature_request",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.713,
+      "grade": "B",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='neutral', text inferred='neutral' (neg=0, pos=1, neu=1)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.75,
+          "detail": "Matched 3 terms from pool of 40: ['listening history', 'mood-based playlist', 'library sorting']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 2 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'search', 'filter by bpm / key'], matched in text: ['search']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Priority 'medium': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'search': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'feature_request': 3 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00048",
+    "user": {
+      "id": "user_1309_0452",
+      "name": "Thomas Armstrong",
+      "email": "thomas.armstrong518@palmer-mitchell.com",
+      "segment": "premium_power",
+      "role": "playlist_curator",
+      "tenure_months": 12,
+      "communication_style": "detailed_technical",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "Europe/London",
+      "persona_seed": 8395
+    },
+    "feedback": {
+      "text": "After monitoring playlists performance for 12 months, the degradation is undeniable. The recommendation engine integration has an error rate that's completely unacceptable for production use. We're migrating to an alternative.",
+      "sentiment": "negative",
+      "taxonomy": [
+        "User Experience > Playlists > Management & Sorting"
+      ]
+    },
+    "metadata": {
+      "csat_score": 3,
+      "platform": "iOS",
+      "subscription_tier": "premium_student",
+      "feature_area": "playlists",
+      "app_version": "8.8.4",
+      "region": "North America",
+      "sentiment": "negative",
+      "priority": "high"
+    },
+    "timestamp": "2026-02-11T12:43:34.346589+00:00",
+    "scenario": "churning_smb",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.683,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "CSAT=3 expects 'neutral', declared='negative', text inferred='negative' (neg=2, pos=0, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.25,
+          "detail": "Matched 1 terms from pool of 40: ['recommendation engine']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Style 'detailed_technical': 4 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['user experience', 'playlists', 'management & sorting'], matched in text: ['playlists']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": false,
+          "score": 0.0,
+          "detail": "Priority 'high': 0 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'playlists': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'churning_smb': 2 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  },
+  {
+    "id": "mirage_music_streaming_42_00049",
+    "user": {
+      "id": "user_1309_0072",
+      "name": "Jennifer Clark",
+      "email": "jennifer.clark97@miller.info",
+      "segment": "free_casual",
+      "role": "weekend_listener",
+      "tenure_months": 10,
+      "communication_style": "casual_consumer",
+      "company_size": null,
+      "company_name": null,
+      "timezone": "America/Chicago",
+      "persona_seed": 8317
+    },
+    "feedback": {
+      "text": "Wow, I just started my trial and I'm genuinely impressed with the discovery features! The 'Made For You' recommendations are absolutely spot on, constantly introducing me to cool new artists and genres I'd never find on my own. Building a Blend playlist with my friends has been an absolute game-changer for our weekend parties. I'm definitely subscribing after this trial ends!",
+      "sentiment": "positive",
+      "taxonomy": [
+        "Feature Request > Discovery > Cross-Genre Blending",
+        "Product > Discovery > Recommendation Quality"
+      ]
+    },
+    "metadata": {
+      "csat_score": 4,
+      "platform": "Web",
+      "subscription_tier": "premium_student",
+      "feature_area": "discovery",
+      "app_version": "8.9.2",
+      "region": "North America",
+      "sentiment": "positive",
+      "priority": "low"
+    },
+    "timestamp": "2025-12-15T10:43:30.302996-06:00",
+    "scenario": "happy_trial",
+    "industry": "music_streaming",
+    "company_name": "StreamFlow",
+    "coherence_validation": {
+      "overall_score": 0.628,
+      "grade": "C",
+      "checks": [
+        {
+          "name": "sentiment_csat_match",
+          "passed": true,
+          "score": 0.6,
+          "detail": "CSAT=4 expects 'positive', declared='positive', text inferred='mixed' (neg=1, pos=1, neu=0)"
+        },
+        {
+          "name": "industry_terminology",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Matched 2 terms from pool of 40: ['Blend playlist', 'Made For You']"
+        },
+        {
+          "name": "user_style_match",
+          "passed": true,
+          "score": 0.5,
+          "detail": "Style 'casual_consumer': 1 style marker(s) found"
+        },
+        {
+          "name": "taxonomy_content_match",
+          "passed": true,
+          "score": 0.3333333333333333,
+          "detail": "Taxonomy terms: ['feature request', 'discovery', 'cross-genre blending', 'product'], matched in text: ['discovery', 'discovery']"
+        },
+        {
+          "name": "priority_urgency_match",
+          "passed": true,
+          "score": 0.9,
+          "detail": "Priority 'low': 1 urgency marker(s) matched"
+        },
+        {
+          "name": "feature_area_relevance",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Feature area 'discovery': direct=True, token=True"
+        },
+        {
+          "name": "scenario_consistency",
+          "passed": true,
+          "score": 1.0,
+          "detail": "Scenario 'happy_trial': 5 signal(s) found"
+        }
+      ],
+      "passed": true
+    }
+  }
+]
